@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.codigossublimes.com/sitemap.xml
+Sitemap: https://codigossublimes.com/sitemap.xml

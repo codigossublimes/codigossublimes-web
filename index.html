@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Arquitectura de la Percepción™ — Experiencias Sublimes Internacional</title>
   <meta name="description" content="Arquitectura de la Percepción™: un sistema de más de 20 años de investigación transdisciplinaria para personas, organizaciones y territorios." />
-  <link rel="canonical" href="https://www.codigossublimes.com/" />
+  <link rel="canonical" href="https://codigossublimes.com/" />
   <meta name="theme-color" content="#0A1628" />
 
   <!-- Favicon -->
@@ -19,16 +19,16 @@
   <meta property="og:locale" content="es_LA" />
   <meta property="og:title" content="Arquitectura de la Percepción™ — Experiencias Sublimes Internacional" />
   <meta property="og:description" content="Arquitectura de la Percepción™: un sistema de más de 20 años de investigación transdisciplinaria para personas, organizaciones y territorios." />
-  <meta property="og:url" content="https://www.codigossublimes.com/" />
-  <meta property="og:image" content="https://www.codigossublimes.com/img/og-codigos-sublimes.jpg" />
+  <meta property="og:url" content="https://codigossublimes.com/" />
+  <meta property="og:image" content="https://codigossublimes.com/img/og-codigos-sublimes.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Geometría dorada sobre fondo cósmico y el texto Arquitectura de la Percepción" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Arquitectura de la Percepción™ — Experiencias Sublimes Internacional" />
   <meta name="twitter:description" content="Arquitectura de la Percepción™: un sistema de más de 20 años de investigación transdisciplinaria para personas, organizaciones y territorios." />
-  <meta name="twitter:image" content="https://www.codigossublimes.com/img/og-codigos-sublimes.jpg" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.codigossublimes.com/#org", "name": "Experiencias Sublimes Internacional", "url": "https://www.codigossublimes.com/", "logo": "https://www.codigossublimes.com/icon-192.png", "founder": [{"@type": "Person", "name": "José Luis Pineda Servín"}, {"@type": "Person", "name": "Maryory Montoya Maya"}]}, {"@type": "WebSite", "@id": "https://www.codigossublimes.com/#web", "url": "https://www.codigossublimes.com/", "name": "Arquitectura de la Percepción™", "inLanguage": "es", "publisher": {"@id": "https://www.codigossublimes.com/#org"}}]}</script>
+  <meta name="twitter:image" content="https://codigossublimes.com/img/og-codigos-sublimes.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://codigossublimes.com/#org", "name": "Experiencias Sublimes Internacional", "url": "https://codigossublimes.com/", "logo": "https://codigossublimes.com/icon-192.png", "founder": [{"@type": "Person", "name": "José Luis Pineda Servín"}, {"@type": "Person", "name": "Maryory Montoya Maya"}]}, {"@type": "WebSite", "@id": "https://codigossublimes.com/#web", "url": "https://codigossublimes.com/", "name": "Arquitectura de la Percepción™", "inLanguage": "es", "publisher": {"@id": "https://codigossublimes.com/#org"}}]}</script>
 
   <!-- Google Fonts: Playfair Display + Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -836,8 +836,9 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
           </button>
         </form>
-        <div class="form-success" id="formSuccess" style="display:none;">
-          ✦ ¡Gracias! Hemos recibido tu mensaje. Te responderemos pronto.
+        <div class="form-success" id="formSuccess" style="display:none;" role="status" aria-live="polite">
+          ✦ Tu mensaje está listo en WhatsApp. Pulsa «Enviar» allí para completarlo.
+          <a id="waFormLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:1rem;">Abrir WhatsApp</a>
         </div>
       </div>
     </div>

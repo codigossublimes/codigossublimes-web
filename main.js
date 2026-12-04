@@ -5,12 +5,16 @@
 
 (function () {
   'use strict';
+
+  // Número de WhatsApp (con código de país, sin +). Lo usan el botón flotante y el formulario de contacto.
+  var WHATSAPP_NUMBER = '524433997759';
+
      // Botón flotante de WhatsApp en todas las páginas
   document.addEventListener('DOMContentLoaded', function () {
     if (!document.querySelector('.whatsapp-float')) {
       var waLink = document.createElement('a');
       waLink.className = 'whatsapp-float';
-      waLink.href = 'https://wa.me/524433997759?text=' + encodeURIComponent('Hola, me gustaría conocer más sobre Arquitectura de Percepción');
+      waLink.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent('Hola, me gustaría conocer más sobre Arquitectura de Percepción');
       waLink.target = '_blank';
       waLink.rel = 'noopener noreferrer';
       waLink.setAttribute('aria-label', 'Escríbenos por WhatsApp');
@@ -360,12 +364,23 @@
 
       if (!valid) return;
 
-      // Simulación de envío exitoso
+      // Enviar por WhatsApp: abre un chat con el mensaje ya redactado
+      var interestText = interest.options[interest.selectedIndex].text;
+      var text = 'Hola, soy ' + name.value.trim() + ' (' + email.value.trim() + ').\n' +
+        'Tipo de consulta: ' + interestText + '\n\n' +
+        message.value.trim() + '\n\n' +
+        '— Enviado desde codigossublimes.com';
+      var waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+
+      var waFormLink = document.getElementById('waFormLink');
+      if (waFormLink) waFormLink.href = waUrl;
+
       contactForm.style.display = 'none';
       if (formSuccess) {
         formSuccess.style.display = 'block';
         formSuccess.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'center' });
       }
+      window.open(waUrl, '_blank', 'noopener');
     });
 
     // Limpiar borde rojo al corregir
