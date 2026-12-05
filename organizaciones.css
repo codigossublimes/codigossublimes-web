@@ -692,19 +692,81 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
+  /* Niveles de participación: escalera vertical (sin carrusel horizontal) */
+  .club {
+    --club-bg: #050D1A;
+  }
+
+  body[data-theme="light"] .club {
+    --club-bg: #F5F3EE;
+  }
+
   .club-grid {
     display: flex;
-    overflow-x: auto;
-    gap: 16px;
-    padding-bottom: 12px;
-    -webkit-overflow-scrolling: touch;
-    scroll-snap-type: x mandatory;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 640px;
+    margin: 0 auto;
+    padding-left: 26px;
+    position: relative;
+    counter-reset: nivel;
+  }
+
+  /* Riel dorado que une los 5 niveles, de menor a mayor escala */
+  .club-grid::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 28px;
+    bottom: 28px;
+    width: 2px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, rgba(212, 175, 55, 0.2), var(--color-gold));
   }
 
   .club-card {
-    min-width: 260px;
-    flex-shrink: 0;
-    scroll-snap-align: start;
+    min-width: 0;
+    width: 100%;
+    text-align: left;
+    padding: 22px 20px;
+    position: relative;
+    counter-increment: nivel;
+  }
+
+  .club-card:hover {
+    transform: none;
+  }
+
+  /* Etiqueta "NIVEL 1…5" */
+  .club-card::before {
+    content: "NIVEL " counter(nivel);
+    display: block;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    font-weight: 700;
+    color: var(--color-gold);
+    margin-bottom: 0.55rem;
+  }
+
+  /* Nodo sobre el riel */
+  .club-card::after {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 24px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--color-gold);
+    box-shadow: 0 0 0 4px var(--club-bg);
+  }
+
+  .club-card h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .club-card p {
+    font-size: 0.9rem;
   }
 }
 
