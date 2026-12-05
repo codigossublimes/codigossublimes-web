@@ -444,16 +444,16 @@
 /* =================== RESPONSIVE =================== */
 @media (max-width: 768px) {
   .que-es-container {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 40px;
   }
 
   .fundamentos-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .valores-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .arq-block {
@@ -583,4 +583,18 @@ body[data-theme="light"] .cta-final h2 {
 
 body[data-theme="light"] .cta-final p {
   color: rgba(42, 42, 42, 0.7);
+}
+
+.fund-card,
+.val-card {
+  min-width: 0;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+@media (max-width: 480px) {
+  .fund-card,
+  .val-card {
+    padding: 28px 22px;
+  }
 }

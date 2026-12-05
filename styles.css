@@ -2445,3 +2445,14 @@ html body[data-theme="light"] .tag-free { color: #3E5C4D !important; opacity: 1;
 }
 .skip-link:focus { top: 12px; outline: 2px solid #fff; outline-offset: 2px; }
 main:focus { outline: none; }
+
+/* ============================================================
+   ACCESIBILIDAD TÁCTIL — Área de toque del botón hamburguesa (44×44 px)
+   Sin cambiar su aspecto: el área extra es invisible.
+   ============================================================ */
+.nav-toggle { position: relative; }
+.nav-toggle::before {
+  content: "";
+  position: absolute;
+  inset: -11px -8px;
+}

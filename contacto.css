@@ -136,7 +136,7 @@ body[data-theme="light"] .contact-form-wrapper {
 
 .form-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -144,6 +144,7 @@ body[data-theme="light"] .contact-form-wrapper {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  min-width: 0;
 }
 
 .form-group label {
@@ -165,6 +166,10 @@ body[data-theme="light"] .contact-form-wrapper {
   padding: 0.8rem 1rem;
   transition: border-color var(--transition), box-shadow var(--transition);
   outline: none;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 body[data-theme="light"] .form-group input,
@@ -255,6 +260,16 @@ body[data-theme="light"] .form-group select option {
   }
 
   .form-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 64px 1rem;
+  }
+
+  .contact-form-wrapper {
+    padding: 28px 18px;
   }
 }
