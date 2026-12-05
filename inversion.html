@@ -31,19 +31,19 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 <link rel="stylesheet" href="inversion.css" />
 
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
 </head>
 <body data-theme="light">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <canvas id="quantum-canvas"></canvas>
+  <canvas id="quantum-canvas" aria-hidden="true"></canvas>
 
   <svg class="sacred-geometry" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <defs>
@@ -91,7 +91,7 @@
 
   <!-- =================== HERO =================== -->
   <header class="inversion-hero" id="hero">
-    <div id="particles-js" class="particles-bg"></div>
+    <div id="particles-js" aria-hidden="true" class="particles-bg"></div>
     <div class="inversion-hero-content">
       <span class="inversion-hero-badge anim-fade-up anim-delay-1">INVERSIÓN</span>
       <h1 class="anim-fade-up anim-delay-1">Elige Tu Nivel de Participación<br />en el Sistema.</h1>
@@ -529,9 +529,10 @@
     </div>
   </footer>
 
-  <script src="quantum-bg.js"></script>
-  <script src="main.js"></script>
+  <script defer src="quantum-bg.js"></script>
+  <script defer src="main.js"></script>
   <script>
+    document.addEventListener('DOMContentLoaded', function () {
     if (window.particlesJS) {
       particlesJS('particles-js', {
         particles: {
@@ -547,6 +548,7 @@
       });
     }
     if (window.AOS) { AOS.init({ duration: 900, once: true, offset: 60 }); }
+  });
   </script>
 </body>
 </html>

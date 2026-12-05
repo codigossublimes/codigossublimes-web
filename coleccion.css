@@ -390,7 +390,7 @@ body[data-theme="light"] .coleccion-hero h1 {
 }
 
 body[data-theme="light"] .coleccion-hero-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .que-es {
@@ -406,7 +406,7 @@ body[data-theme="light"] .galeria {
 }
 
 body[data-theme="light"] .galeria-note {
-  color: rgba(42, 42, 42, 0.55);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .galeria-celda {
@@ -415,7 +415,7 @@ body[data-theme="light"] .galeria-celda {
 }
 
 body[data-theme="light"] .galeria-label {
-  color: rgba(42, 42, 42, 0.5);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .adquisicion {

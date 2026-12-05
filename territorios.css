@@ -397,7 +397,7 @@ body[data-theme="light"] .ter-hero h1 {
 }
 
 body[data-theme="light"] .ter-hero-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .actor {
@@ -435,7 +435,7 @@ body[data-theme="light"] .caso-texto {
 }
 
 body[data-theme="light"] .caso-num p {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .proceso {
@@ -459,7 +459,7 @@ body[data-theme="light"] .cta-territorio h2 {
 }
 
 body[data-theme="light"] .cta-note {
-  color: rgba(42, 42, 42, 0.55);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 /* === Lista dentro de caso-caja (usada en frutos.html) === */

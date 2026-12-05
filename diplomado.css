@@ -372,7 +372,7 @@ body[data-theme="light"] .diplomado-hero h1 {
 }
 
 body[data-theme="light"] .diplomado-hero-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .que-es {
@@ -444,5 +444,5 @@ body[data-theme="light"] .cta-final h2 {
 }
 
 body[data-theme="light"] .cta-final p {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }

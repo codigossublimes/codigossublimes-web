@@ -836,7 +836,7 @@ body[data-theme="light"] .org-hero h1 {
 }
 
 body[data-theme="light"] .org-hero-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .problema {
@@ -853,7 +853,7 @@ body[data-theme="light"] .problema-pill {
 }
 
 body[data-theme="light"] .problema-pill p {
-  color: rgba(42, 42, 42, 0.65);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .transforma {
@@ -861,7 +861,7 @@ body[data-theme="light"] .transforma {
 }
 
 body[data-theme="light"] .transforma-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .transforma-card {
@@ -907,7 +907,7 @@ body[data-theme="light"] .alianza {
 }
 
 body[data-theme="light"] .alianza-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .alianza-card {
@@ -941,7 +941,7 @@ body[data-theme="light"] .club-card h3 {
 }
 
 body[data-theme="light"] .club-card p {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .club-nucleo {
@@ -953,7 +953,7 @@ body[data-theme="light"] .roi {
 }
 
 body[data-theme="light"] .roi-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .roi-col h3 {
@@ -999,7 +999,7 @@ body[data-theme="light"] .cierre-cita {
 }
 
 body[data-theme="light"] .cierre-texto {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 /* === FAQ Institucional === */

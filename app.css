@@ -347,7 +347,7 @@ body[data-theme="light"] .app-hero h1 {
 }
 
 body[data-theme="light"] .app-hero-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .tools {
@@ -376,7 +376,7 @@ body[data-theme="light"] .tool-list li {
 }
 
 body[data-theme="light"] .tool-italic {
-  color: rgba(42, 42, 42, 0.5);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .app-benefits {
@@ -417,5 +417,5 @@ body[data-theme="light"] .app-cta-final h2 {
 }
 
 body[data-theme="light"] .app-cta-final p {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }

@@ -381,7 +381,7 @@ body[data-theme="light"] .retiro-hero h1 {
 }
 
 body[data-theme="light"] .retiro-hero-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .que-es {
@@ -397,7 +397,7 @@ body[data-theme="light"] .presencia {
 }
 
 body[data-theme="light"] .presencia-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .presencia-card {

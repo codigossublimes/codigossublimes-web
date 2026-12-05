@@ -576,7 +576,7 @@ body[data-theme="light"] .inversion-hero h1 {
 }
 
 body[data-theme="light"] .inversion-hero-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .intro {
@@ -622,7 +622,7 @@ body[data-theme="light"] .servicio-card p {
 }
 
 body[data-theme="light"] .servicio-lista li {
-  color: rgba(42, 42, 42, 0.68);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .corporativo {
@@ -630,7 +630,7 @@ body[data-theme="light"] .corporativo {
 }
 
 body[data-theme="light"] .corporativo-subtitle {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .corporativo-card {
@@ -639,7 +639,7 @@ body[data-theme="light"] .corporativo-card {
 }
 
 body[data-theme="light"] .corporativo-sub {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .corporativo-precio {
@@ -647,7 +647,7 @@ body[data-theme="light"] .corporativo-precio {
 }
 
 body[data-theme="light"] .corporativo-lista li {
-  color: rgba(42, 42, 42, 0.68);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .estrategica {
@@ -676,7 +676,7 @@ body[data-theme="light"] .estrategica-precio {
 }
 
 body[data-theme="light"] .estrategica-sub {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
 
 body[data-theme="light"] .estrategica-lista li {
@@ -692,5 +692,5 @@ body[data-theme="light"] .cta-final h2 {
 }
 
 body[data-theme="light"] .cta-final p {
-  color: rgba(42, 42, 42, 0.6);
+  color: rgba(42, 42, 42, 0.72);
 }
