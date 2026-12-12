@@ -67,7 +67,15 @@
   border: 1px solid rgba(212, 175, 55, 0.35); background: var(--color-glass); font-weight: 500;
 }
 .dim-lista b { font-family: var(--font-heading); color: var(--color-gold); font-size: 1.1rem; min-width: 1.6em; }
-@media (min-width: 760px) { .dim-lista { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 480px) {
+  .dim-lista { gap: 8px; }
+}
+@media (max-width: 420px) {
+  .dim-lista { grid-template-columns: minmax(0, 1fr); }
+  .dim-lista li { padding: 12px 10px; gap: 6px; font-size: 0.88rem; min-width: 0; }
+  .dim-lista b { min-width: 1.4em; font-size: 1rem; }
+}
+@media (min-width: 960px) { .dim-lista { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* Aviso "en construcción / en actualización" */
 .aviso-construccion {
