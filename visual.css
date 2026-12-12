@@ -1,0 +1,86 @@
+/* ============================================================
+   CAPA VISUAL — dinamismo y belleza compartidos por todas las páginas
+   (barra de progreso, geometría en héroes, separadores, bandas de foto,
+   rueda de 8 dimensiones, avisos "en construcción")
+   ============================================================ */
+
+/* Barra de progreso de lectura */
+#scroll-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 10001;
+  background: linear-gradient(90deg, var(--color-ether), var(--color-gold));
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+}
+
+/* Geometría sagrada girando lentamente detrás de los héroes */
+.hero-con-geo { position: relative; isolation: isolate; overflow: hidden; }
+.geo-deco {
+  position: absolute; right: -14%; top: 50%; width: min(640px, 100vw); aspect-ratio: 1;
+  transform: translateY(-50%); opacity: 0.2; pointer-events: none; z-index: -1; color: var(--color-gold);
+}
+.geo-deco svg { width: 100%; height: 100%; animation: geo-spin 140s linear infinite; }
+@keyframes geo-spin { to { transform: rotate(360deg); } }
+
+/* Separador ornamental entre secciones */
+.sep-geo { position: relative; height: 0; z-index: 5; pointer-events: none; }
+.sep-geo span {
+  position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%);
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--color-cosmos); border: 1px solid rgba(212, 175, 55, 0.5); color: var(--color-gold);
+  box-shadow: 0 0 0 6px rgba(212, 175, 55, 0.08);
+}
+.sep-geo svg { width: 22px; height: 22px; }
+
+/* Banda fotográfica a todo el ancho */
+.foto-banda { position: relative; margin: 0; overflow: hidden; height: clamp(280px, 48vw, 540px); background: #0A1628; }
+.foto-banda img {
+  position: absolute; left: 0; top: -9%; width: 100%; height: 118%; object-fit: cover; will-change: transform;
+}
+.foto-banda::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(10, 22, 40, 0.1) 25%, rgba(10, 22, 40, 0.85) 100%);
+}
+.foto-banda figcaption {
+  position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; max-width: 920px;
+  padding: clamp(20px, 4vw, 48px) clamp(20px, 6vw, 80px); color: #fff;
+}
+.fb-tag { display: block; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; color: #E8CF7A; margin-bottom: 0.6rem; }
+.foto-banda figcaption p { font-family: var(--font-heading); font-size: clamp(1.25rem, 3.6vw, 2.1rem); line-height: 1.3; margin: 0; color: #fff; text-wrap: balance; }
+
+/* Tarjetas: brillo dorado al pasar o enfocar */
+[class$="-card"] { transition: box-shadow var(--transition), transform var(--transition); }
+[class$="-card"]:hover, [class$="-card"]:focus-within { box-shadow: 0 16px 44px rgba(212, 175, 55, 0.2); }
+
+/* Rueda de las 8 dimensiones */
+.dimensiones { padding: 80px 1.5rem; text-align: center; }
+.dimensiones-inner { max-width: 980px; margin: 0 auto; }
+.dimensiones h2 { font-family: var(--font-heading); font-size: clamp(1.6rem, 4.5vw, 2.4rem); color: var(--color-gold); margin: 0.5rem 0 1rem; }
+.dimensiones .dim-intro { max-width: 640px; margin: 0 auto 2rem; opacity: 0.85; line-height: 1.7; }
+.dim-rueda { width: min(360px, 82vw); margin: 0 auto 2rem; color: var(--color-gold); }
+.dim-rueda svg { width: 100%; height: auto; display: block; }
+.dim-rueda .petalo { fill: rgba(212, 175, 55, 0.08); stroke: currentColor; stroke-width: 1.2; transition: fill 0.4s; }
+.dim-rueda .petalo:hover { fill: rgba(212, 175, 55, 0.25); }
+.dim-rueda .num { fill: currentColor; font: 600 15px var(--font-body); text-anchor: middle; dominant-baseline: central; }
+.dim-rueda .centro { fill: currentColor; opacity: 0.9; }
+.dim-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.dim-lista li {
+  display: flex; align-items: center; gap: 10px; text-align: left; padding: 14px 16px; border-radius: var(--radius);
+  border: 1px solid rgba(212, 175, 55, 0.35); background: var(--color-glass); font-weight: 500;
+}
+.dim-lista b { font-family: var(--font-heading); color: var(--color-gold); font-size: 1.1rem; min-width: 1.6em; }
+@media (min-width: 760px) { .dim-lista { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Aviso "en construcción / en actualización" */
+.aviso-construccion {
+  display: flex; gap: 16px; align-items: flex-start; max-width: 860px; margin: 40px auto; padding: 20px 22px;
+  border-radius: var(--radius); border: 1.5px dashed var(--color-gold); background: var(--color-glass);
+  box-sizing: border-box; width: calc(100% - 3rem);
+}
+.aviso-construccion svg { flex: 0 0 38px; width: 38px; height: 38px; color: var(--color-gold); animation: aviso-giro 8s linear infinite; }
+@keyframes aviso-giro { to { transform: rotate(360deg); } }
+.aviso-construccion strong { display: block; font-family: var(--font-heading); color: var(--color-gold); font-size: 1.1rem; margin-bottom: 4px; }
+.aviso-construccion p { margin: 0 0 10px; line-height: 1.6; opacity: 0.9; }
+.aviso-construccion a { color: var(--color-gold); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  .geo-deco svg, .aviso-construccion svg { animation: none; }
+}

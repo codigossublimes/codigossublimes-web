@@ -36,6 +36,7 @@
 
   <!-- CSS -->
  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="visual.css" />
 <link rel="stylesheet" href="app.css" />
 
   <!-- particles.js CDN -->
@@ -137,7 +138,17 @@
   </header>
 
   <!-- =================== SECCIÓN 1: LAS 4 HERRAMIENTAS =================== -->
-  <section class="tools" id="herramientas">
+    <section class="dimensiones" id="dimensiones">
+    <div class="dimensiones-inner" data-aos="fade-up">
+      <span class="app-hero-badge">CALENDARIO ENERGÉTICO</span>
+      <h2>Cada día, ocho dimensiones de tu vida</h2>
+      <p class="dim-intro">La guía diaria recorre ocho dimensiones para que sepas cómo habitar el día con mayor inteligencia.</p>
+      <div class="dim-rueda"><svg viewBox="0 0 400 400" role="img" aria-label="Rueda de las ocho dimensiones del Calendario Energético"><circle cx="200" cy="200" r="190" fill="none" stroke="currentColor" stroke-opacity=".25"/><circle cx="200" cy="200" r="102" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="3 6"/><circle class="petalo" cx="200.0" cy="50.0" r="48"/><text class="num" x="200.0" y="50.0">01</text><circle class="petalo" cx="306.1" cy="93.9" r="48"/><text class="num" x="306.1" y="93.9">02</text><circle class="petalo" cx="350.0" cy="200.0" r="48"/><text class="num" x="350.0" y="200.0">03</text><circle class="petalo" cx="306.1" cy="306.1" r="48"/><text class="num" x="306.1" y="306.1">04</text><circle class="petalo" cx="200.0" cy="350.0" r="48"/><text class="num" x="200.0" y="350.0">05</text><circle class="petalo" cx="93.9" cy="306.1" r="48"/><text class="num" x="93.9" y="306.1">06</text><circle class="petalo" cx="50.0" cy="200.0" r="48"/><text class="num" x="50.0" y="200.0">07</text><circle class="petalo" cx="93.9" cy="93.9" r="48"/><text class="num" x="93.9" y="93.9">08</text><circle class="centro" cx="200" cy="200" r="16"/></svg></div>
+      <ul class="dim-lista"><li><b>01</b>Propósito</li><li><b>02</b>Emociones</li><li><b>03</b>Pensamientos</li><li><b>04</b>Actividades</li><li><b>05</b>Salud</li><li><b>06</b>Amor</li><li><b>07</b>Abundancia</li><li><b>08</b>Sexualidad</li></ul>
+    </div>
+  </section>
+
+<section class="tools" id="herramientas">
     <div class="tools-container">
       <h2 data-aos="fade-up">cuatro Herramientas. Un Sistema.</h2>
 
@@ -523,6 +534,7 @@
   <!-- JS -->
   <script defer src="quantum-bg.js"></script>
 <script defer src="main.js"></script>
+  <script defer src="visual.js"></script>
   <script>
     // FAQ Accordion
     document.querySelectorAll('.faq-question').forEach(function(btn) {
