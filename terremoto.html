@@ -33,26 +33,26 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#132430;
-    --ink-soft:#3c5361;
+    --ink:#0f2f34;
+    --ink-soft:#3c615d;
     --paper:#F6F3EC;
     --paper-dim:#ece7da;
     --signal:#E2A335;
     --signal-deep:#B9791C;
-    --line:#12232f22;
-    --calm:#5C7A6E;
+    --line:#0f2e3222;
+    --calm:#5c7a77;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
   body{
     background:var(--paper);
     color:var(--ink);
-    font-family:'Inter', sans-serif;
+    font-family:'Cormorant Garamond', sans-serif;
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
   }
   h1,h2,h3{
-    font-family:'Newsreader', serif;
+    font-family:'Cormorant Garamond', serif;
     font-weight:500;
     letter-spacing:-0.01em;
     color:var(--ink);
@@ -65,7 +65,7 @@
     display:flex; justify-content:space-between; align-items:center;
     padding:26px 28px; max-width:1040px; margin:0 auto;
   }
-  .brand{font-family:'Newsreader', serif; font-size:1.15rem; font-weight:600;}
+  .brand{font-family:'Cormorant Garamond', serif; font-size:1.15rem; font-weight:600;}
   .brand span{color:var(--signal-deep);}
   nav a.cta{
     background:var(--ink); color:var(--paper); text-decoration:none;
@@ -130,10 +130,10 @@
     padding:26px 0; border-top:1px solid var(--line);
   }
   .feature-row:last-child{border-bottom:1px solid var(--line);}
-  .feature-name{font-family:'Newsreader', serif; font-size:1.2rem;}
+  .feature-name{font-family:'Cormorant Garamond', serif; font-size:1.2rem;}
   .feature-desc{color:var(--ink-soft); max-width:56ch;}
   .tag-free{
-    display:inline-block; font-size:0.78rem; color:#46695a;
+    display:inline-block; font-size:0.78rem; color:#466966;
     border:1px solid var(--calm); border-radius:2px; padding:2px 8px; margin-top:8px;
   }
 
@@ -142,7 +142,7 @@
   section.how h2{font-size:1.9rem; margin-bottom:40px;}
   .how-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:32px;}
   .how-step .num{
-    font-family:'Newsreader', serif; font-style:italic; color:var(--signal-deep);
+    font-family:'Cormorant Garamond', serif; font-style:italic; color:var(--signal-deep);
     font-size:1.6rem; display:block; margin-bottom:10px;
   }
   .how-step h3{font-size:1.15rem; margin-bottom:8px; font-weight:500;}
@@ -157,13 +157,13 @@
     padding:52px 44px; display:grid; grid-template-columns:1.3fr 0.7fr; gap:32px; align-items:center;
   }
   .closing-box h2{color:var(--paper); font-size:1.8rem; margin-bottom:12px;}
-  .closing-box p{color:#cfd8dc; max-width:44ch;}
+  .closing-box p{color:#dcd8cf; max-width:44ch;}
   .closing-actions{display:flex; flex-direction:column; gap:12px; align-items:flex-start;}
   .btn-on-dark{
     background:var(--signal); color:var(--ink); text-decoration:none;
     padding:14px 26px; border-radius:2px; font-weight:600; font-size:0.98rem;
   }
-  .closing-note{font-size:0.82rem; color:#9fb0b8;}
+  .closing-note{font-size:0.82rem; color:#9fb8b6;}
 
   footer{
     padding:30px 0 50px; border-top:1px solid var(--line);
@@ -187,7 +187,7 @@
   z-index: 10000;
   padding: 10px 18px;
   background: #D4AF37;
-  color: #0A1628;
+  color: #0a2428;
   font-weight: 600;
   border-radius: 8px;
   text-decoration: none;
@@ -196,8 +196,10 @@
 .skip-link:focus { top: 12px; outline: 2px solid #fff; outline-offset: 2px; }
 main:focus { outline: none; }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sublime.css">
 </head>
-<body>
+<body class="sb-terremoto">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
 <nav>
@@ -319,5 +321,6 @@ main:focus { outline: none; }
   </div>
 </footer>
 
+<script src="sublime.js"></script>
 </body>
 </html>

@@ -6,14 +6,14 @@
    1. VARIABLES Y RESET GLOBAL
    ============================================================ */
 :root {
-  --color-cosmos: #0A1628;
+  --color-cosmos: #0a2428;
   --color-gold: #D4AF37;
   --color-white: #FFFFFF;
-  --color-ether: #2C5F7F;
-  --color-glass: rgba(44, 95, 127, 0.1);
+  --color-ether: #2c7f77;
+  --color-glass: rgba(44,127,119, 0.1);
 
   --font-heading: 'Playfair Display', Georgia, serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Cormorant Garamond', -apple-system, BlinkMacSystemFont, sans-serif;
 
   --nav-height: 80px;
   --radius: 12px;
@@ -25,7 +25,7 @@ body[data-theme="light"] {
   --color-cosmos: #F5F3EE;
   --color-gold: #7F6008;
   --color-white: #1a1a1a;
-  --color-ether: #4A7A9A;
+  --color-ether: #4a9a92;
   --color-glass: rgba(184, 148, 31, 0.08);
 }
 
@@ -99,7 +99,7 @@ ul {
   height: 40px;
   border-radius: 50%;
   border: 1px solid var(--color-gold);
-  background: rgba(10, 22, 40, 0.6);
+  background: rgba(10,36,40, 0.6);
   backdrop-filter: blur(10px);
   color: var(--color-gold);
   cursor: pointer;
@@ -179,7 +179,7 @@ body[data-theme="light"] .theme-toggle .icon-light { display: block; }
 
 /* Estado inicial: transparente sobre el hero */
 .navbar.scrolled {
-  background: rgba(10, 22, 40, 0.85);
+  background: rgba(10,36,40, 0.85);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   box-shadow: 0 1px 0 rgba(212, 175, 55, 0.15);
@@ -361,7 +361,7 @@ body[data-theme="light"] .navbar.scrolled {
   font-size: clamp(1rem, 1.6vw, 1.15rem);
   font-weight: 400;
   line-height: 1.7;
-  color: #5A8AAB;
+  color: #5aaba3;
   max-width: 700px;
   margin: 0 auto 2.5rem;
 }
@@ -466,7 +466,7 @@ body[data-theme="light"] .hero-subtitle {
    8. MANIFIESTO
    ============================================================ */
 .manifesto {
-  background: linear-gradient(180deg, rgba(10,22,40,0.86) 0%, rgba(13,31,60,0.86) 100%);
+  background: linear-gradient(180deg, rgba(10,36,40,0.86) 0%, rgba(13,54,60,0.86) 100%);
   padding: 120px 1.5rem;
   position: relative;
   z-index: 2;
@@ -515,7 +515,7 @@ body[data-theme="light"] .manifesto-text p {
   max-width: 760px;
   margin: 60px auto;
   padding: 40px;
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid rgba(212, 175, 55, 0.5);
   border-left: 4px solid var(--color-gold);
   border-radius: var(--radius);
@@ -543,7 +543,7 @@ body[data-theme="light"] .manifesto-quote {
 }
 
 .pillar {
-  background: #050D1A;
+  background: #05171a;
   border-top: 2px solid var(--color-gold);
   border-radius: var(--radius);
   padding: 40px 30px;
@@ -593,7 +593,7 @@ body[data-theme="light"] .pillar-text {
    9. ECOSISTEMA
    ============================================================ */
 .ecosystem {
-  background: linear-gradient(180deg, rgba(13,31,60,0.86) 0%, rgba(10,22,40,0.86) 100%);
+  background: linear-gradient(180deg, rgba(13,54,60,0.86) 0%, rgba(10,36,40,0.86) 100%);
   padding: 120px 1.5rem;
   position: relative;
   z-index: 2;
@@ -621,13 +621,13 @@ body[data-theme="light"] .ecosystem {
 .section-subtitle {
   font-size: 1.05rem;
   font-weight: 400;
-  color: #B0C4D8;
+  color: #b0d8d4;
   text-align: center;
   margin-bottom: 3rem;
 }
 
 body[data-theme="light"] .section-subtitle {
-  color: #4A7A9A;
+  color: #4a9a92;
 }
 
 /* Tabs */
@@ -659,7 +659,7 @@ body[data-theme="light"] .section-subtitle {
 
 .tab.active {
   background: var(--color-gold);
-  color: #0A1628;
+  color: #0a2428;
   box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
 }
 
@@ -677,7 +677,7 @@ body[data-theme="light"] .section-subtitle {
   font-size: 0.95rem;
   font-style: italic;
   text-align: center;
-  color: #B0C4D8;
+  color: #b0d8d4;
   max-width: 700px;
   margin: 0 auto 2.5rem;
   font-weight: 400;
@@ -685,7 +685,7 @@ body[data-theme="light"] .section-subtitle {
 }
 
 body[data-theme="light"] .tab-intro {
-  color: #4A7A9A;
+  color: #4a9a92;
 }
 
 /* Cards grid */
@@ -696,8 +696,8 @@ body[data-theme="light"] .tab-intro {
 }
 
 .eco-card {
-  background: #050D1A;
-  border: 1px solid #2C5F7F;
+  background: #05171a;
+  border: 1px solid #2c7f77;
   border-radius: var(--radius);
   padding: 30px;
   display: flex;
@@ -708,7 +708,7 @@ body[data-theme="light"] .tab-intro {
 
 body[data-theme="light"] .eco-card {
   background: #FFFFFF;
-  border-color: rgba(74, 122, 154, 0.3);
+  border-color: rgba(74,154,146, 0.3);
 }
 
 .eco-card:hover {
@@ -760,7 +760,7 @@ body[data-theme="light"] .eco-text {
 
 .btn-ghost-gold:hover {
   background: var(--color-gold);
-  color: #0A1628;
+  color: #0a2428;
   border-color: var(--color-gold);
 }
 
@@ -768,7 +768,7 @@ body[data-theme="light"] .eco-text {
    10. APP CÓDIGOS SUBLIMES
    ============================================================ */
 .app-section {
-  background: linear-gradient(180deg, rgba(10,22,40,0.86) 0%, rgba(13,31,60,0.86) 100%);
+  background: linear-gradient(180deg, rgba(10,36,40,0.86) 0%, rgba(13,54,60,0.86) 100%);
   padding: 120px 1.5rem;
   position: relative;
   z-index: 2;
@@ -832,7 +832,7 @@ body[data-theme="light"] .app-section {
 .app-paragraph {
   font-size: 1rem;
   line-height: 1.8;
-  color: #C0D0DD;
+  color: #ddd5c0;
   font-weight: 400;
   margin-bottom: 2rem;
 }
@@ -880,13 +880,13 @@ body[data-theme="light"] .app-features li {
 
 .btn-note {
   font-size: 0.82rem;
-  color: #8A9BAA;
+  color: #8aaaa7;
   font-weight: 400;
   margin-top: 1rem;
 }
 
 body[data-theme="light"] .btn-note {
-  color: #6a7a8a;
+  color: #6a8a87;
 }
 
 /* --- Mockup de celular --- */
@@ -900,8 +900,8 @@ body[data-theme="light"] .btn-note {
   position: relative;
   width: 280px;
   height: 560px;
-  background: #0A1628;
-  border: 3px solid #2C5F7F;
+  background: #0a2428;
+  border: 3px solid #2c7f77;
   border-radius: 36px;
   padding: 12px;
   box-shadow:
@@ -919,7 +919,7 @@ body[data-theme="light"] .btn-note {
 .phone-screen {
   width: 100%;
   height: 100%;
-  background: linear-gradient(180deg, #050D1A 0%, #0A1628 100%);
+  background: linear-gradient(180deg, #05171a 0%, #0a2428 100%);
   border-radius: 24px;
   padding: 20px 16px;
   display: flex;
@@ -939,8 +939,8 @@ body[data-theme="light"] .btn-note {
 }
 
 .phone-card {
-  background: rgba(5, 13, 26, 0.5);
-  border: 1px solid rgba(44, 95, 127, 0.5);
+  background: rgba(5,23,26, 0.5);
+  border: 1px solid rgba(44,127,119, 0.5);
   border-radius: 10px;
   padding: 14px 16px;
   font-size: 0.82rem;
@@ -971,7 +971,7 @@ body[data-theme="light"] .btn-note {
 .plan-intro {
   font-size: 0.95rem;
   line-height: 1.7;
-  color: #B0C4D8;
+  color: #b0d8d4;
   font-weight: 400;
   text-align: center;
   max-width: 700px;
@@ -979,7 +979,7 @@ body[data-theme="light"] .btn-note {
 }
 
 body[data-theme="light"] .plan-intro {
-  color: #4A7A9A;
+  color: #4a9a92;
 }
 
 /* Pricing grid */
@@ -998,8 +998,8 @@ body[data-theme="light"] .plan-intro {
 }
 
 .pricing-card {
-  background: #050D1A;
-  border: 1px solid #2C5F7F;
+  background: #05171a;
+  border: 1px solid #2c7f77;
   border-radius: var(--radius);
   padding: 32px 24px;
   display: flex;
@@ -1009,7 +1009,7 @@ body[data-theme="light"] .plan-intro {
 
 body[data-theme="light"] .pricing-card {
   background: #FFFFFF;
-  border-color: rgba(74, 122, 154, 0.3);
+  border-color: rgba(74,154,146, 0.3);
 }
 
 .pricing-card:hover {
@@ -1029,7 +1029,7 @@ body[data-theme="light"] .pricing-card {
 
 .pricing-card-recommended {
   border: 2px solid var(--color-gold);
-  background: linear-gradient(180deg, #050D1A 0%, #0A1628 100%);
+  background: linear-gradient(180deg, #05171a 0%, #0a2428 100%);
   position: relative;
 }
 
@@ -1055,17 +1055,17 @@ body[data-theme="light"] .pricing-card-recommended {
 }
 
 .pricing-header-blue {
-  background: rgba(44, 95, 127, 0.3);
+  background: rgba(44,127,119, 0.3);
   color: var(--color-white);
 }
 
 .pricing-header-gold {
   background: var(--color-gold);
-  color: #0A1628;
+  color: #0a2428;
 }
 
 .pricing-header-deep {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid var(--color-gold);
   color: var(--color-gold);
 }
@@ -1076,7 +1076,7 @@ body[data-theme="light"] .pricing-card-recommended {
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  background: #0A1628;
+  background: #0a2428;
   color: var(--color-gold);
   border: 1px solid var(--color-gold);
   padding: 2px 8px;
@@ -1084,7 +1084,7 @@ body[data-theme="light"] .pricing-card-recommended {
 }
 
 .pricing-header-gold .pop-badge {
-  background: #0A1628;
+  background: #0a2428;
   color: var(--color-gold);
 }
 
@@ -1119,7 +1119,7 @@ body[data-theme="light"] .price-monthly {
 .price-period {
   font-size: 0.9rem;
   font-weight: 400;
-  color: #8A9BAA;
+  color: #8aaaa7;
 }
 
 .pricing-yearly {
@@ -1138,25 +1138,25 @@ body[data-theme="light"] .price-monthly {
 .pricing-subtext {
   text-align: center;
   font-size: 0.85rem;
-  color: #B0C4D8;
+  color: #b0d8d4;
   font-weight: 400;
   margin-bottom: 0.3rem;
 }
 
 body[data-theme="light"] .pricing-subtext {
-  color: #4A7A9A;
+  color: #4a9a92;
 }
 
 .pricing-validity {
   text-align: center;
   font-size: 0.78rem;
-  color: #8A9BAA;
+  color: #8aaaa7;
   font-weight: 400;
   margin-bottom: 1.2rem;
 }
 
 body[data-theme="light"] .pricing-validity {
-  color: #6a7a8a;
+  color: #6a8a87;
 }
 
 /* Features list */
@@ -1195,7 +1195,7 @@ body[data-theme="light"] .pricing-features li {
 }
 
 .pricing-features li.no {
-  color: #7D8D9C;
+  color: #7d9c99;
   opacity: 1;
 }
 
@@ -1234,7 +1234,7 @@ body[data-theme="light"] .pricing-features li {
 }
 
 .inv-card {
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid rgba(212, 175, 55, 0.25);
   border-radius: var(--radius);
   padding: 28px 24px;
@@ -1282,18 +1282,18 @@ body[data-theme="light"] .inv-price {
 .inv-desc {
   font-size: 0.82rem;
   line-height: 1.6;
-  color: #B0C4D8;
+  color: #b0d8d4;
   font-weight: 400;
   margin-bottom: 1.2rem;
 }
 
 body[data-theme="light"] .inv-desc {
-  color: #4A7A9A;
+  color: #4a9a92;
 }
 
 .investment-note {
   font-size: 0.78rem;
-  color: #7A8B9A;
+  color: #7a9a97;
   font-weight: 400;
   text-align: center;
   max-width: 600px;
@@ -1301,7 +1301,7 @@ body[data-theme="light"] .inv-desc {
 }
 
 body[data-theme="light"] .investment-note {
-  color: #8a9aaa;
+  color: #8aaaa7;
 }
 
 /* ============================================================
@@ -1387,7 +1387,7 @@ body[data-theme="light"] .investment-note {
     flex-direction: column;
     justify-content: center;
     gap: 2.5rem;
-    background: rgba(10, 22, 40, 0.98);
+    background: rgba(10,36,40, 0.98);
     backdrop-filter: blur(30px);
     -webkit-backdrop-filter: blur(30px);
     padding: 2rem;
@@ -1478,7 +1478,7 @@ body[data-theme="light"] #quantum-canvas {
 
 /* === PROBLEMAS === */
 .problemas {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -1523,7 +1523,7 @@ body[data-theme="light"] #quantum-canvas {
 .problemas-intro {
   max-width: 750px;
   margin: 0 auto 4rem;
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid var(--color-gold);
   border-radius: 12px;
   padding: 40px;
@@ -1562,11 +1562,11 @@ body[data-theme="light"] #quantum-canvas {
 }
 
 .problema-bloque:nth-child(odd) {
-  background: #0A1628;
+  background: #0a2428;
 }
 
 .problema-bloque:nth-child(even) {
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid rgba(212, 175, 55, 0.15);
 }
 
@@ -1601,19 +1601,19 @@ body[data-theme="light"] #quantum-canvas {
 }
 
 .problema-col-problema {
-  background: rgba(5, 13, 26, 0.5);
+  background: rgba(5,23,26, 0.5);
 }
 
 .problema-col-solucion {
   border-left: 3px solid var(--color-gold);
-  background: rgba(5, 13, 26, 0.3);
+  background: rgba(5,23,26, 0.3);
 }
 
 .problema-badge-red {
   display: inline-block;
-  background: rgba(180, 40, 40, 0.15);
-  border: 1px solid rgba(180, 40, 40, 0.3);
-  color: #c47a7a;
+  background: rgba(171,130,49, 0.15);
+  border: 1px solid rgba(171,130,49, 0.3);
+  color: #c4ab7a;
   padding: 3px 10px;
   border-radius: 20px;
   font-size: 0.68rem;
@@ -1802,7 +1802,7 @@ body[data-theme="light"] .problemas-cierre p {
 
 /* === BENEFICIOS === */
 .benefits {
-  background: linear-gradient(180deg, rgba(10,22,40,0.86) 0%, rgba(13,31,60,0.86) 100%);
+  background: linear-gradient(180deg, rgba(10,36,40,0.86) 0%, rgba(13,54,60,0.86) 100%);
   padding: 120px 1.5rem;
   position: relative;
   z-index: 2;
@@ -1840,7 +1840,7 @@ body[data-theme="light"] .problemas-cierre p {
 }
 
 .benefit-card {
-  background: #050D1A;
+  background: #05171a;
   border-left: 3px solid var(--color-gold);
   padding: 32px;
   border-radius: 8px;
@@ -1913,7 +1913,7 @@ body[data-theme="light"] .benefits-subtitle {
 
 /* === ECONOMIA CUANTICA === */
 .economia-cuantica {
-  background: #050D1A;
+  background: #05171a;
   border-top: 1px solid var(--color-gold);
   border-bottom: 1px solid var(--color-gold);
   padding: 100px 1.5rem;
@@ -1930,7 +1930,7 @@ body[data-theme="light"] .benefits-subtitle {
 .economia-badge {
   display: inline-block;
   background: var(--color-gold);
-  color: #0A1628;
+  color: #0a2428;
   padding: 6px 18px;
   border-radius: 20px;
   font-size: 0.75rem;
@@ -1974,7 +1974,7 @@ body[data-theme="light"] .benefits-subtitle {
 }
 
 .economia-card {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid var(--color-gold);
   border-radius: 8px;
   padding: 28px;
@@ -2008,7 +2008,7 @@ body[data-theme="light"] .benefits-subtitle {
 }
 
 .economia-highlight {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid var(--color-gold);
   border-radius: 12px;
   padding: 40px;
@@ -2096,7 +2096,7 @@ body[data-theme="light"] .economia-highlight p {
 
 .footer-social a:hover {
   background: var(--color-gold);
-  color: #050D1A;
+  color: #05171a;
   border-color: var(--color-gold);
   box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
 }
@@ -2135,8 +2135,8 @@ body[data-theme="light"] .economia-highlight p {
 /* ============================================================
    AJUSTES DE CONTRASTE — TEMA CLARO (WCAG AA)
    ============================================================ */
-body[data-theme="light"] .price-period { color: #4A5A68 !important; }
-body[data-theme="light"] .problema-badge-red { color: #9B4A4A !important; }
+body[data-theme="light"] .price-period { color: #4a6865 !important; }
+body[data-theme="light"] .problema-badge-red { color: #9b804a !important; }
 body[data-theme="light"] .caso-italic,
 body[data-theme="light"] .personalizada-italic { color: var(--color-gold) !important; }
 body[data-theme="light"] .breadcrumb,
@@ -2159,7 +2159,7 @@ body[data-theme="light"] .breadcrumb a { color: var(--color-gold) !important; }
     flex-direction: column;
     justify-content: center;
     gap: 1.6rem;
-    background: rgba(10, 22, 40, 0.98);
+    background: rgba(10,36,40, 0.98);
     backdrop-filter: blur(30px);
     -webkit-backdrop-filter: blur(30px);
     padding: 2rem;
@@ -2230,7 +2230,7 @@ body[data-theme="light"] .pricing-institucional { background: rgba(127, 96, 8, 0
 /* === FOOTER === */
 
 .site-footer {
-  background: rgba(5,13,26,0.86);
+  background: rgba(5,23,26,0.86);
   padding: 80px 1.5rem 30px;
   position: relative;
   z-index: 2;
@@ -2264,14 +2264,14 @@ body[data-theme="light"] .site-footer {
 
 .footer-tagline {
   font-size: 0.88rem;
-  color: #8A9BAA;
+  color: #8aaaa7;
   font-weight: 300;
   margin-bottom: 1.8rem;
   font-style: italic;
 }
 
 body[data-theme="light"] .footer-tagline {
-  color: #5a6a7a;
+  color: #5a7a77;
 }
 
 .footer-social {
@@ -2293,7 +2293,7 @@ body[data-theme="light"] .footer-tagline {
 
 .footer-social a:hover {
   background: var(--color-gold);
-  color: #050D1A;
+  color: #05171a;
   border-color: var(--color-gold);
   box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
 }
@@ -2323,13 +2323,13 @@ body[data-theme="light"] .footer-tagline {
 
 .footer-links a {
   font-size: 0.85rem;
-  color: #9AB0C0;
+  color: #9ac0bc;
   font-weight: 300;
   transition: color var(--transition);
 }
 
 body[data-theme="light"] .footer-links a {
-  color: #4a5a6a;
+  color: #4a6a67;
 }
 
 .footer-links a:hover {
@@ -2339,14 +2339,14 @@ body[data-theme="light"] .footer-links a {
 /* Col 3: CTA */
 .footer-cta-text {
   font-size: 0.82rem;
-  color: #7A8B9A;
+  color: #7a9a97;
   font-weight: 300;
   margin-top: 1rem;
   line-height: 1.6;
 }
 
 body[data-theme="light"] .footer-cta-text {
-  color: #6a7a8a;
+  color: #6a8a87;
 }
 
 /* Divisoria */
@@ -2359,13 +2359,13 @@ body[data-theme="light"] .footer-cta-text {
 .footer-copyright {
   text-align: center;
   font-size: 0.78rem;
-  color: #7D8D9C;
+  color: #7d9c99;
   font-weight: 300;
   line-height: 1.6;
 }
 
 body[data-theme="light"] .footer-copyright {
-  color: #7a8a9a;
+  color: #7a9a97;
 }
 
 /* ============================================================
@@ -2399,17 +2399,17 @@ body[data-theme="light"] .footer-copyright {
    LEGIBILIDAD TEMA CLARO — contraste mínimo 4.5:1 (WCAG AA)
    ============================================================ */
 html body[data-theme="light"] :is(.references-note,.recognitions-note,.numbers-note,.galeria-note,.footer-copyright,.footer-cta-text,.footer-tagline,.tool-italic,.galeria-label,.cta-note,.problema-metrica-desc,.corporativo-subtitle,.transforma-subtitle,.alianza-subtitle,.roi-subtitle,.presencia-subtitle,.btn-note,.app-hero-subtitle,.equipo-hero-subtitle,.sistema-hero-subtitle,.coleccion-hero-subtitle,.diplomado-hero-subtitle,.inversion-hero-subtitle,.org-hero-subtitle,.retiro-hero-subtitle,.ter-hero-subtitle,.app-cta-note,.section-subtitle,.hero-subtitle,.timeline-subtitle,.plan-intro,.benefits-subtitle,.problemas-subtitle,.servicio-subprecio,.cierre-texto,.corporativo-sub,.estrategica-sub,.price-period,.pricing-validity,.app-cta-final p) {
-  color: #50565E;
+  color: #505e5d;
 }
 html body[data-theme="light"] .pricing-features li.no { color: #666666; opacity: 1; }
 html body[data-theme="light"] :is(.tab.active,.economia-badge,.estrategica-nivel) { color: #FFFFFF; }
 html body[data-theme="light"] :is(.pop-badge,.phone-header,.phone-card) { color: #D4AF37; }
 html body[data-theme="light"] .galeria-foto-overlay { color: #F0DC9A; }
-html body[data-theme="light"] .problema-badge-red { color: #8B3A3A; }
-html body[data-theme="light"] :is(.app-cta-note,.problema-metrica-desc) { color: #50565E !important; opacity: 1; }
-html body[data-theme="light"] .tag-free { color: #3E5C4D !important; }
-html body[data-theme="light"] .problema-badge-red { color: #8B3A3A !important; opacity: 1; }
-html body[data-theme="light"] .tag-free { color: #3E5C4D !important; opacity: 1; }
+html body[data-theme="light"] .problema-badge-red { color: #8b703a; }
+html body[data-theme="light"] :is(.app-cta-note,.problema-metrica-desc) { color: #505e5d !important; opacity: 1; }
+html body[data-theme="light"] .tag-free { color: #3e5c59 !important; }
+html body[data-theme="light"] .problema-badge-red { color: #8b703a !important; opacity: 1; }
+html body[data-theme="light"] .tag-free { color: #3e5c59 !important; opacity: 1; }
 
 /* Botones largos: que el texto pase a otra línea en vez de cortarse en celular */
 @media (max-width: 600px) {
@@ -2437,7 +2437,7 @@ html body[data-theme="light"] .tag-free { color: #3E5C4D !important; opacity: 1;
   z-index: 10000;
   padding: 10px 18px;
   background: #D4AF37;
-  color: #0A1628;
+  color: #0a2428;
   font-weight: 600;
   border-radius: 8px;
   text-decoration: none;

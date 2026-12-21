@@ -1,0 +1,19 @@
+/* Estructuras de la naturaleza, pétalos y hilo de luz */
+.na{fill:none;stroke:#d4af6a;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:.72}
+.na.t{stroke:#69DACE;stroke-opacity:.6}
+.na-svg{display:block;width:100%;overflow:visible}
+.na-sep{display:flex;padding:clamp(18px,4vw,46px) 0;pointer-events:none;overflow:hidden}
+.na-sep .na-svg{width:min(78vw,520px);filter:drop-shadow(0 0 4px #d4af6a44)}
+.na-sep.l{justify-content:flex-start;padding-left:4vw}.na-sep.r{justify-content:flex-end;padding-right:4vw}
+@media(min-width:900px){.na-sep .na-svg{width:min(30vw,440px)}.na-sep.l{padding-left:10vw}.na-sep.r{padding-right:10vw}}
+.sb-sep{display:none!important}
+.sb-patron{display:none!important}
+.pe-hero{position:absolute;left:50%;top:50%;width:min(135vw,80vh,680px);aspect-ratio:1;translate:-50% -50%;z-index:-1;pointer-events:none;-webkit-mask-image:radial-gradient(circle,#000 24%,transparent 70%);mask-image:radial-gradient(circle,#000 24%,transparent 70%)}
+.na-hilo{position:fixed;left:5px;top:0;bottom:0;width:2px;z-index:900;pointer-events:none}
+.na-hilo i{position:absolute;inset:0;background:linear-gradient(#69DACE,#F6E3A8);transform-origin:top;transform:scaleY(var(--p,0));filter:drop-shadow(0 0 5px #d4af6aaa)}
+.na-hilo::after{content:"";position:absolute;left:-3px;top:calc(var(--p,0)*100%);width:8px;height:8px;border-radius:50%;background:#fff6d6;box-shadow:0 0 10px #F6E3A8,0 0 24px #d4af6a;translate:0 -50%}
+.na-pre{opacity:0;scale:.96}
+.sb-luz.na-pre{translate:0 42px!important}
+.na-pre.na-in{opacity:1;scale:1;transition:opacity 1.1s ease,scale 1.1s cubic-bezier(.2,.8,.2,1),translate 1.2s cubic-bezier(.2,.8,.2,1)!important}
+.sb-luz.na-pre.na-in{translate:0 0!important}
+@media(prefers-reduced-motion:reduce){.na{stroke-dashoffset:0}.na-pre{opacity:1;scale:1}.sb-luz.na-pre{translate:none!important}.na-hilo{display:none}}

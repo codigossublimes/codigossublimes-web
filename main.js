@@ -302,7 +302,7 @@
           counterObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.3 });
+    }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
     counterObserver.observe(numbersSection);
   } else if (numbersSection) {
     // Fallback: animar al cargar

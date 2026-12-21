@@ -10,8 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Una columna de 720px. Fondo claro por defecto, turquesa para estructura y dorado para énfasis. Figuras orbitales y en espiral en vez de cuadrículas. */
-:root{--bg:#F6FBF9;--surface:#FFFFFF;--line:#C9E0DA;--text:#0E2B2E;--muted:#40595A;--accent:#0B7C74;--on-accent:#FFFFFF;--gold:#E39D1F;--gold-fill:#F2B04A;--gold-text:#86570A;--on-gold:#1B1405;--tint:#E2F3EF;--mark:#F7DC9B;--bar:rgba(246,251,249,.97);--glow:linear-gradient(160deg,#FFF4DA,#FFFFFF);--r:18px;--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;color-scheme:light}
-:root[data-mode="dark"]{--bg:#0E1A1D;--surface:#15262A;--line:#2B4348;--text:#EAF1EC;--muted:#A3B7B3;--accent:#4CC5A6;--on-accent:#0E1A1D;--gold:#F2B04A;--gold-text:#F2B04A;--tint:#143A36;--mark:#6B4E12;--bar:rgba(14,26,29,.97);--glow:linear-gradient(160deg,#1E2A22,#15262A);color-scheme:dark}
+:root{--bg:#F6FBF9;--surface:#FFFFFF;--line:#e0d9c9;--text:#0E2B2E;--muted:#40595A;--accent:#0B7C74;--on-accent:#FFFFFF;--gold:#E39D1F;--gold-fill:#F2B04A;--gold-text:#86570A;--on-gold:#1B1405;--tint:#E2F3EF;--mark:#F7DC9B;--bar:rgba(246,251,249,.97);--glow:linear-gradient(160deg,#FFF4DA,#FFFFFF);--r:18px;--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;color-scheme:light}
+:root[data-mode="dark"]{--bg:#0E1A1D;--surface:#15262A;--line:#2B4348;--text:#EAF1EC;--muted:#A3B7B3;--accent:#4cc5b9;--on-accent:#0E1A1D;--gold:#F2B04A;--gold-text:#F2B04A;--tint:#143A36;--mark:#6B4E12;--bar:rgba(14,26,29,.97);--glow:linear-gradient(160deg,#103338,#15262A);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--body);padding-bottom:110px}
@@ -26,8 +26,10 @@ h2{font-size:clamp(28px,6vw,38px);font-weight:700;margin-bottom:12px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sublime.css">
 </head>
-<body>
+<body class="sb-codigos">
 
 <header>
 <style>
@@ -513,5 +515,6 @@ header .lead{font-size:19px;margin:16px 0 28px}
   });
 })();
 </script>
+<script src="sublime.js"></script>
 </body>
 </html>

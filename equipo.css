@@ -3,7 +3,7 @@
 /* =================== HERO =================== */
 .equipo-hero {
   min-height: 50vh;
-  background: rgba(10, 22, 40, 0.86);
+  background: rgba(10,36,40, 0.86);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -51,7 +51,7 @@
 
 /* =================== SECCIÓN 1: HISTORIA =================== */
 .historia {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -90,7 +90,7 @@
 
 /* =================== SECCIÓN 2: PERFILES =================== */
 .perfiles {
-  background: #0A1628;
+  background: #0a2428;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -108,7 +108,7 @@
 }
 
 .perfil-card {
-  background: rgba(5, 13, 26, 0.5);
+  background: rgba(5,23,26, 0.5);
   border: 1px solid rgba(212, 175, 55, 0.2);
   border-radius: 12px;
   padding: 48px 40px;
@@ -124,7 +124,7 @@
   width: 160px;
   height: 160px;
   border-radius: 50%;
-  background: #2C5F7F;
+  background: #2c7f77;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -200,7 +200,7 @@
 
 /* =================== SECCIÓN 3: LABORATORIO VIVO =================== */
 .laboratorio {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -260,7 +260,7 @@
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #050D1A;
+  background: #05171a;
   border: 2px solid var(--color-gold);
 }
 
@@ -282,7 +282,7 @@
 
 /* =================== SECCIÓN 4: SISTEMA CREADO =================== */
 .sistema-creado {
-  background: #0A1628;
+  background: #0a2428;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;
@@ -295,7 +295,7 @@
 }
 
 .sistema-creado-box {
-  background: #050D1A;
+  background: #05171a;
   border: 2px solid var(--color-gold);
   border-radius: 12px;
   padding: 60px 48px;

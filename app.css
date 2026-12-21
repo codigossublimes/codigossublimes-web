@@ -3,7 +3,7 @@
 /* =================== HERO =================== */
 .app-hero {
   min-height: 50vh;
-  background: rgba(10, 22, 40, 0.86);
+  background: rgba(10,36,40, 0.86);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -57,7 +57,7 @@
 
 /* =================== SECCIÓN 1: HERRAMIENTAS =================== */
 .tools {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -84,7 +84,7 @@
 }
 
 .tool-card {
-  background: #0A1628;
+  background: #0a2428;
   border: 2px solid var(--color-gold);
   padding: 48px;
   border-radius: 12px;
@@ -159,12 +159,12 @@
 
 /* =================== SECCIÓN 2: BENEFICIOS (override) =================== */
 .app-benefits {
-  background: #0A1628 !important;
+  background: #0a2428 !important;
 }
 
 /* =================== SECCIÓN 3: PLANES =================== */
 .app-plans-section {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -177,7 +177,7 @@
 
 /* =================== SECCIÓN 4: FAQ =================== */
 .faq-section {
-  background: #0A1628;
+  background: #0a2428;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -216,7 +216,7 @@
 
 .faq-question {
   width: 100%;
-  background: #050D1A;
+  background: #05171a;
   border: none;
   padding: 20px 24px;
   display: flex;
@@ -234,7 +234,7 @@
 }
 
 .faq-question:hover {
-  background: #0A1628;
+  background: #0a2428;
 }
 
 .faq-arrow {
@@ -250,7 +250,7 @@
 .faq-answer {
   max-height: 0;
   overflow: hidden;
-  background: #0A1F33;
+  background: #0a2e33;
   transition: max-height 0.4s ease, padding 0.3s ease;
   padding: 0 24px;
 }
@@ -268,7 +268,7 @@
 
 /* =================== SECCIÓN 5: CTA FINAL =================== */
 .app-cta-final {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;

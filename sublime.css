@@ -1,0 +1,47 @@
+:root, body, body[data-theme] {
+  --color-cosmos:#031518; --color-gold:#D4AF6A; --color-white:#FBF7EC; --color-ether:#0E7C7C; --color-glass:rgba(105,218,206,.07);
+  --font-heading:'Marcellus',Georgia,serif; --font-body:'Cormorant Garamond',Georgia,serif;
+  --abismo:#031518; --turq:#69DACE; --oro:#D4AF6A; --luz:#F6E3A8; --marfil:#FBF7EC; --radius:22px;
+}
+html{font-size:21px}
+body{background:radial-gradient(ellipse 90% 50% at 50% 0,#08383f 0,transparent 70%) fixed,#031518 !important;font-weight:500}
+h1,h2,h3,h4{font-family:var(--font-heading)!important;font-weight:400!important}
+.theme-toggle,.sacred-geometry,.particles-bg,.geo-deco{display:none!important}
+.navbar{background:rgba(3,21,24,.82)!important;backdrop-filter:blur(14px);border-bottom:1px solid #d4af6a33}
+.btn-primary,.btn-nav-special{background:linear-gradient(110deg,#B8914C,#F6E3A8 45%,#C9A35C)!important;background-size:220% 100%!important;color:#031518!important;border-radius:99px!important;border-color:transparent!important;transition:background-position 1s,box-shadow .6s!important}
+.btn-primary:hover,.btn-nav-special:hover{background-position:100% 0!important;box-shadow:0 0 38px #d4af6a88!important}
+.btn-ghost-gold{border-radius:99px!important}
+.sb-luz{position:relative;border-color:#d4af6a44!important;background-image:radial-gradient(380px circle at var(--mx,50%) var(--my,-40%),rgba(105,218,206,.16),transparent 65%)!important;transition:box-shadow .7s,translate .7s!important}
+.sb-luz:hover{box-shadow:0 0 0 1px #d4af6a99,0 18px 60px #69dace26!important;translate:0 -4px}
+.sb-hero{position:relative!important;isolation:isolate;overflow:hidden}
+.sb-patron{position:absolute!important;inset:0;width:100%!important;height:100%!important;z-index:-1!important;pointer-events:none;max-width:none!important}
+.sb-hero h1{text-shadow:0 0 30px #031518,0 0 10px #031518}
+.sb-hero p{text-shadow:0 0 14px #031518,0 0 6px #031518}
+.sb-w{display:inline-block;opacity:0;filter:blur(12px);translate:0 .35em;transition:opacity 1.3s,filter 1.3s,translate 1.3s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*65ms)}
+.sb-vis .sb-w{opacity:1;filter:none;translate:0 0}
+.sb-p{opacity:.06;filter:blur(5px);transition:opacity 1.5s ease .15s,filter 1.5s ease .15s}
+.sb-p.sb-vis{opacity:1;filter:none}
+blockquote{border-color:#69DACE!important}
+.sep-geo{display:none!important}
+.sb-sep{display:flex;justify-content:center;align-items:center;gap:clamp(8px,2.5vw,26px);padding:26px 12px;pointer-events:none}
+.sb-sep canvas{width:clamp(38px,7vw,76px);height:clamp(38px,7vw,76px);border-radius:50%;animation:sb-r 9s ease-in-out infinite;animation-delay:calc(var(--i)*-1.3s)}
+@keyframes sb-r{50%{opacity:.42;scale:.88}}
+.foto-banda img,.caso img,main img:not(.sb-patron){transition:filter 1.2s}
+#scroll-progress{background:linear-gradient(90deg,#69DACE,#F6E3A8)!important}
+.sb-prev{position:fixed;left:12px;bottom:12px;z-index:2000;background:#031518e6;border:1px solid #d4af6a66;border-radius:99px;padding:5px 13px;font:italic 15px 'Cormorant Garamond',serif;color:#F6E3A8;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.sb-w,.sb-p{opacity:1!important;filter:none!important;translate:none!important;transition:none!important}.sb-sep canvas{animation:none}}
+/* páginas con diseño propio */
+:root:has(body.sb-codigos), :root[data-mode]{--bg:#031518!important;--surface:#072429!important;--line:#d4af6a44!important;--text:#FBF7EC!important;--muted:#b9cdcb!important;--accent:#69DACE!important;--on-accent:#031518!important;--gold:#D4AF6A!important;--gold-fill:#E8CA85!important;--gold-text:#F6E3A8!important;--on-gold:#031518!important;--tint:#0a3a3f!important;--mark:#5b4a1d!important;--bar:rgba(3,21,24,.94)!important;--glow:linear-gradient(160deg,#122a26,#072429)!important;--display:'Marcellus',serif!important;--body:'Cormorant Garamond',serif!important;color-scheme:dark}
+.sb-codigos .mode{display:none}
+.sb-codigos{font-size:20px!important}
+.sb-terremoto{--ink:#FBF7EC!important;--ink-soft:#d5d0c4!important;--paper:#031518!important;--paper-dim:#08282f!important;--signal:#D4AF6A!important;--signal-deep:#E8CA85!important;--line:#d4af6a33!important;--calm:#69DACE!important}
+.sb-terremoto, .sb-terremoto p{font-family:'Cormorant Garamond',serif}
+.sb-terremoto nav a.cta{background:#D4AF6A;color:#031518;border-radius:99px}
+.sb-terremoto .seismo-box{border:1px solid #d4af6a44}
+.sb-frutos .org-hero{padding:calc(var(--nav-height) + 60px) 22px 80px!important;text-align:center;height:auto!important;min-height:56vh;display:flex;align-items:center;justify-content:center}
+.sb-frutos .org-hero-content{max-width:900px;margin:auto}
+.sb-solidos{display:none!important;position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:40;mix-blend-mode:screen}
+
+/* etapa 1: dos letras */
+body,body *:not(svg):not(svg *){font-family:'Cormorant Garamond',Georgia,serif!important}
+body :is(h1,h2,h3,h1 *,h2 *,h3 *,.sb-pasos b){font-family:'Marcellus',Georgia,serif!important}

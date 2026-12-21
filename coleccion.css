@@ -8,7 +8,7 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: #0A1628;
+  background: #0a2428;
   padding: calc(var(--nav-height, 80px) + 2rem) 1.5rem 3rem;
   overflow: hidden;
 }
@@ -60,7 +60,7 @@
 
 /* =================== SECCIÓN 1: QUÉ ES =================== */
 .que-es {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -97,7 +97,7 @@
 
 /* =================== SECCIÓN 2: GALERÍA =================== */
 .galeria {
-  background: #0A1628;
+  background: #0a2428;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;
@@ -133,7 +133,7 @@
 }
 
 .galeria-celda {
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid rgba(212, 175, 55, 0.4);
   border-radius: 8px;
   aspect-ratio: 1;
@@ -176,7 +176,7 @@
   position: relative;
   padding: 0;
   overflow: hidden;
-  background: #050D1A;
+  background: #05171a;
 }
 
 .galeria-celda-foto img {
@@ -194,7 +194,7 @@
   left: 0;
   right: 0;
   padding: 10px 14px;
-  background: linear-gradient(to top, rgba(5, 13, 26, 0.85), transparent);
+  background: linear-gradient(to top, rgba(5,23,26, 0.85), transparent);
   color: var(--color-gold);
   font-size: 0.75rem;
   letter-spacing: 0.05em;
@@ -223,7 +223,7 @@
 
 /* =================== SECCIÓN 3: ADQUISICIÓN =================== */
 .adquisicion {
-  background: #050D1A;
+  background: #05171a;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;
@@ -251,7 +251,7 @@
 }
 
 .adquisicion-card {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid rgba(212, 175, 55, 0.4);
   padding: 40px;
   border-radius: 8px;
@@ -286,7 +286,7 @@
 }
 
 .adquisicion-caja {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid var(--color-gold);
   border-radius: 12px;
   padding: 40px;
@@ -303,7 +303,7 @@
 
 /* =================== SECCIÓN 4: PERSONALIZADA =================== */
 .personalizada {
-  background: #0A1628;
+  background: #0a2428;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;

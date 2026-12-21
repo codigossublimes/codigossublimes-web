@@ -40,6 +40,8 @@
   <script defer src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sublime.css">
 </head>
 <body data-theme="light">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -123,6 +125,79 @@
       </div>
     </div>
   </section>
+<style>
+.sb-qg .sec{max-width:1180px;margin:auto;padding:100px 24px;text-align:left}
+.sb-qg h2{font-size:clamp(31px,4.4vw,54px);margin-bottom:22px;color:var(--marfil);line-height:1.15}
+.sb-qg p{max-width:54ch;color:#e5e2dc}
+.sb-qg button{font:inherit;color:#e5e2dc}
+.sb-qg .elems button[aria-pressed=true],.sb-qg .tabs button[aria-pressed=true]{color:#031518}
+</style>
+<style>
+.qg{background:radial-gradient(ellipse at 50% 30%,#07343c,var(--abismo) 70%);border-block:1px solid #d4af6a33}
+.qg .top2{text-align:center}
+.qg .top2 p{margin:auto;max-width:62ch}
+.lab{display:grid;gap:30px;align-items:center;margin-top:46px}
+@media(min-width:900px){.lab{grid-template-columns:1.25fr 1fr}}
+#atomo{width:100%;aspect-ratio:1;display:block;touch-action:pan-y;cursor:grab;border-radius:50%;background:radial-gradient(circle,#0a3f46 0,#031518 68%);box-shadow:0 0 0 1px #d4af6a44,0 0 90px #69dace2e;max-width:600px;margin:auto}
+.elems,.tabs{display:flex;gap:10px;flex-wrap:wrap}
+.elems button,.tabs button{background:transparent;border:1px solid #d4af6a88;border-radius:99px;padding:8px 16px;font-size:18px;cursor:pointer;transition:background .5s,color .5s}
+.elems button[aria-pressed=true],.tabs button[aria-pressed=true]{background:var(--luz);color:var(--abismo)}
+.ficha{margin-top:24px;min-height:190px}
+.ficha h3{font-size:36px;color:var(--turq);margin-bottom:8px}
+.nota{font-size:17px;font-style:italic;color:#9fb5b3;margin-top:18px}
+.aplica{margin-top:90px;border:1px solid #d4af6a55;border-radius:28px;padding:38px 28px;background:#031518b3}
+.aplica h3{font-size:clamp(27px,3vw,38px);margin-bottom:22px}
+.tres{display:grid;gap:26px;margin-top:28px}
+@media(min-width:800px){.tres{grid-template-columns:repeat(3,1fr)}}
+.tres b{display:block;font:400 23px Marcellus,serif;color:var(--luz);margin-bottom:6px}
+.tres p{font-size:19px;line-height:1.5}
+</style>
+<section class="qg sb-qg" id="ciencia"><div class="sec">
+<div class="top2"><h2>Geometría cuántica de probabilidades</h2>
+<p>Parece poesía, y es ciencia. Un electrón no gira en una órbita fija: existe como una nube de lugares donde es más o menos probable encontrarlo. Esa probabilidad tiene forma. Es la geometría de la materia, y es la base sobre la que está pensada la Arquitectura de la Percepción.</p></div>
+<div class="lab">
+<canvas id="atomo" aria-label="Nube de probabilidad de un orbital atómico girando en tres dimensiones"></canvas>
+<div><div class="elems" id="elems"></div>
+<div class="ficha" aria-live="polite"><h3 id="at"></h3><p id="ap"></p></div>
+<p class="nota">Cada punto de luz se calcula en vivo con las soluciones de la ecuación de Schrödinger para el átomo de hidrógeno, usadas aquí para mostrar la forma de cada tipo de orbital. Oro y turquesa son las dos fases de la onda. Arrastra para girarla.</p></div>
+</div>
+<div class="aplica"><h3>De la forma del átomo a la forma de tu realidad</h3>
+<div class="tabs" id="tabs"></div><div class="tres" id="tres"></div></div>
+</div></section>
+<script>
+(()=>{const E=[
+['Hidrógeno','Orbital 1s. La esfera: la forma más simple en que la materia organiza su probabilidad. Un centro y todas las direcciones posibles.',p=>Math.exp(-p.r),5],
+['Oxígeno','Orbital 2p. Dos lóbulos que se abren desde un mismo centro. Es parte de la geometría que le permite enlazarse y formar el agua que somos.',p=>p.z*Math.exp(-p.r/2),12],
+['Hierro','Orbital 3d. Dos lóbulos y un anillo que los abraza. Los electrones d participan en el magnetismo del hierro y en su química, la misma que lleva oxígeno por tu sangre.',p=>(3*p.z*p.z-p.r*p.r)*Math.exp(-p.r/3),24],
+['Gadolinio','Orbital 4f. Lóbulos y anillos en una arquitectura cada vez más compleja. Sus electrones f le dan propiedades magnéticas que se usan en resonancias médicas.',p=>p.z*(5*p.z*p.z-3*p.r*p.r)*Math.exp(-p.r/4),38]];
+const c=atomo,g=c.getContext('2d'),q=matchMedia('(prefers-reduced-motion:reduce)').matches,N=innerWidth<700?3500:7500,C={};
+function nube(i){if(C[i])return C[i];const f=E[i][2],R=E[i][3],s=()=>{const x=(Math.random()*2-1)*R,y=(Math.random()*2-1)*R,z=(Math.random()*2-1)*R;return{x,y,z,r:Math.hypot(x,y,z)}};
+let M=0;for(let k=0;k<60000;k++){const v=f(s());M=Math.max(M,v*v)}
+const o=[];let t=0;while(o.length<N&&t++<6e6){const p=s(),v=f(p);if(Math.random()*M<v*v)o.push([p.x/R,p.y/R,p.z/R,v>=0])}
+let m=0;const d=o.map(p=>Math.hypot(p[0],p[1],p[2])).sort((a,b)=>a-b);m=d[d.length*.97|0];o.forEach(p=>{p[0]/=m;p[1]/=m;p[2]/=m});return C[i]=o}
+let P,ang=.6,inc=.35,drag=null,on=false,W=0;
+function ver(i){P=nube(i);at.textContent=E[i][0];ap.textContent=E[i][1];[...elems.children].forEach((b,j)=>b.setAttribute('aria-pressed',i==j));pinta()}
+function pinta(){const w=c.clientWidth,r=Math.min(devicePixelRatio||1,2);if(W!=w){W=w;c.width=c.height=w*r}g.setTransform(r,0,0,r,0,0);g.globalCompositeOperation='source-over';g.clearRect(0,0,w,w);g.globalCompositeOperation='lighter';
+const ca=Math.cos(ang),sa=Math.sin(ang),ci=Math.cos(inc),si=Math.sin(inc),k=w*.36;
+for(const p of P){const x=p[0]*ca-p[1]*sa,y=p[0]*sa+p[1]*ca,z=p[2]*ci-y*si,dp=y*ci+p[2]*si;
+g.fillStyle=p[3]?'rgba(246,205,120,.5)':'rgba(82,222,210,.5)';const s=1.5+dp*.5;g.fillRect(w/2+x*k,w/2-z*k,s,s)}}
+E.forEach((e,i)=>{const b=document.createElement('button');b.textContent=e[0];b.onclick=()=>ver(i);elems.append(b)});
+ver(2);
+c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(!drag)return;ang+=(e.clientX-drag[0])*.01;inc=Math.max(-1.4,Math.min(1.4,inc+(e.clientY-drag[1])*.006));drag=[e.clientX,e.clientY];pinta()};
+c.onpointerup=c.onpointercancel=()=>drag=null;
+new IntersectionObserver(e=>on=e[0].isIntersecting).observe(c);
+if(!q)(function f(){if(on&&!drag){ang+=.004;pinta()}requestAnimationFrame(f)})();
+addEventListener('resize',pinta);
+const A={'Personas':['Una misma materia puede organizarse en formas muy distintas, según su configuración.','Cada persona porta una configuración propia para percibir. A eso le llamamos su Código.','Conocerla permite decidir, cuidarse y relacionarse desde la propia forma.'],
+'Organizaciones':['El comportamiento de un sistema depende de cómo se relacionan sus partes, y no solo de cuáles son.','Leemos un equipo como un sistema de configuraciones que pueden complementarse.','Diagnóstico del equipo, reorganización de roles e indicadores pactados antes de empezar.'],
+'Territorios':['Cuando muchas partículas se organizan juntas aparecen propiedades que ninguna tiene por separado.','Leemos un territorio como un campo con vocación propia, hecho de su gente, su historia y su naturaleza.','Diagnóstico territorial, identidad y rutas de turismo por resonancia, con pilotos medibles.']};
+const T=['Lo que muestra la ciencia','Cómo lo modelamos','Lo que entregamos'];
+function ap2(k){[...tabs.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==k));tres.innerHTML=A[k].map((x,i)=>'<div><b>'+T[i]+'</b><p>'+x+'</p></div>').join('')}
+Object.keys(A).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>ap2(k);tabs.append(b)});ap2('Organizaciones');
+})();
+</script>
+
 
   <!-- =================== SECCIÓN 2: LO QUE TRANSFORMA =================== -->
   <section class="transforma" id="transforma">
@@ -484,5 +559,6 @@
     });
   });
   </script>
+<script src="sublime.js"></script>
 </body>
 </html>

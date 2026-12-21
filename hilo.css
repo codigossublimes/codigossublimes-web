@@ -1,0 +1,103 @@
+/* Portada: el hilo dorado */
+.hl{position:relative;isolation:isolate;overflow:hidden;padding:2vh 0 6vh}
+.hl-svg{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
+.hl-base{fill:none;stroke:#d4af6a;stroke-opacity:.16;stroke-width:1.4}
+.hl-path{fill:none;stroke:url(#hlg);stroke-width:2.6;stroke-linecap:round;filter:drop-shadow(0 0 5px #d4af6aaa) drop-shadow(0 0 14px #69dace66)}
+.hl-head{fill:#fff6d6;filter:drop-shadow(0 0 8px #F6E3A8) drop-shadow(0 0 22px #d4af6a);opacity:0;transition:opacity .6s}
+.hl.run .hl-head{opacity:1}
+.hl-cap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:15vh 24px;min-height:78vh;justify-content:center}
+.hl-cap>*{max-width:34rem}
+.hl-geo{width:150px;height:150px;margin-bottom:22px;position:relative}
+.hl-geo svg{width:100%;height:100%;overflow:visible}
+.hl-geo::before{content:"";position:absolute;inset:-30%;border-radius:50%;background:radial-gradient(circle,#69dace33,transparent 65%);opacity:0;transition:opacity 1.6s}
+.hl-cap.on .hl-geo::before{opacity:1}
+.hl-s{fill:none;stroke:#F6E3A8;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s cubic-bezier(.3,.7,.2,1);transition-delay:calc(var(--k)*140ms)}
+.hl-s.t{stroke:#69DACE}
+.hl-cap.on .hl-s{stroke-dashoffset:0}
+.hl-dot{fill:#F6E3A8;opacity:0;transition:opacity 1s 1.4s}
+.hl-cap.on .hl-dot{opacity:1;animation:hl-p 3.2s ease-in-out infinite}
+@keyframes hl-p{50%{opacity:.35}}
+.hl-cap h2{font-size:clamp(1.9rem,7.4vw,3rem);line-height:1.15;color:#FBF7EC;margin:0 0 14px;text-shadow:0 0 24px #031518,0 0 8px #031518}
+.hl-cap p{font-size:1.12rem;line-height:1.55;color:#e9e3d3;margin:0;text-shadow:0 0 16px #031518,0 0 6px #031518}
+.hl-r{opacity:0;filter:blur(8px);translate:0 .6em;transition:opacity 1.2s,filter 1.2s,translate 1.2s cubic-bezier(.2,.8,.2,1)}
+.hl-cap.on .hl-r{opacity:1;filter:none;translate:0 0}
+.hl-cap.on .hl-r:nth-child(3){transition-delay:.2s}.hl-cap.on .hl-r:nth-child(4){transition-delay:.4s}
+/* arte: foto a sangre con paralaje */
+.hl-arte{min-height:100vh;width:100%;max-width:none;overflow:hidden;padding-inline:0}
+.hl-arte>*{max-width:34rem;padding-inline:24px}
+.hl-foto{position:absolute;inset:0;z-index:-1;background-size:cover;background-position:center;translate:0 var(--py,0px);opacity:.36;-webkit-mask:linear-gradient(transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
+/* app: tres pantallas */
+.hl-tel{display:flex;align-items:center;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;max-width:none!important;padding:8px 24px 26px;margin-top:26px;scrollbar-width:none}
+.hl-tel::-webkit-scrollbar{display:none}
+.hl-tel figure{flex:0 0 min(62vw,250px);margin:0;scroll-snap-align:center;border-radius:26px;overflow:hidden;border:1px solid #d4af6a77;box-shadow:0 20px 50px #0008,0 0 40px #69dace22;background:#fbf7ec}
+.hl-tel img{display:block;width:100%;height:auto}
+.hl-cta{display:inline-block;margin-top:22px}
+/* testimonios */
+.hl-vid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;max-width:none!important;padding:8px 24px 26px;margin-top:26px;scrollbar-width:none}
+.hl-vid::-webkit-scrollbar{display:none}
+.hl-v{flex:0 0 min(72vw,290px);scroll-snap-align:center;position:relative;border-radius:24px;overflow:hidden;border:1px solid #d4af6a77;background:#031518;aspect-ratio:4/5;box-shadow:0 20px 50px #0008}
+.hl-v video{width:100%;height:100%;object-fit:cover;display:block}
+.hl-v button{position:absolute;inset:0;border:0;background:linear-gradient(transparent 45%,#031518e6);color:#FBF7EC;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:18px;gap:10px;font:inherit}
+.hl-v button i{width:58px;height:58px;border-radius:50%;border:1.5px solid #F6E3A8;display:grid;place-items:center;background:#031518aa;box-shadow:0 0 26px #d4af6a66;animation:hl-p 3s infinite}
+.hl-v button i::after{content:"";border-left:16px solid #F6E3A8;border-block:10px solid transparent;margin-left:5px}
+.hl-v button span{font-size:1.02rem;line-height:1.3;text-shadow:0 0 12px #031518}
+.hl-v.play button{display:none}
+/* cierre */
+.hl-fin{min-height:92vh}
+.hl-fin .hl-geo{width:230px;height:230px}
+@media(min-width:900px){.hl-cap{min-height:90vh}.hl-cap>*{max-width:40rem}.hl-tel,.hl-vid{justify-content:center}}
+@media(prefers-reduced-motion:reduce){.hl-s{stroke-dashoffset:0!important;transition:none}.hl-r{opacity:1!important;filter:none!important;translate:none!important;transition:none}.hl-dot{opacity:1;animation:none}.hl-foto{translate:none!important}.hl-v button i{animation:none}}
+.hl-foto{max-width:none!important;width:100%}
+
+/* Portada limpia: fondo tenue, texto con contraste */
+.sb-hero .sb-patron{opacity:.24!important}
+.sb-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 95% 70% at 50% 42%,#031518f2 0,#031518d9 55%,#031518a6 100%)}
+.sb-hero{-webkit-mask:linear-gradient(#000 90%,transparent);mask:linear-gradient(#000 90%,transparent);padding-bottom:15vh!important}
+.sb-hero .hero-title{font-size:clamp(1.55rem,6.4vw,2.7rem)!important;line-height:1.28!important;letter-spacing:.01em;color:#FBF7EC!important}
+.sb-hero .hero-subtitle{font-size:clamp(1rem,4.2vw,1.2rem)!important;line-height:1.6!important;color:#e6e0d0!important;max-width:36rem;margin-inline:auto}
+/* figuras cuánticas girando despacio una vez dibujadas */
+.hl-cap.on .hl-geo svg{animation:hl-gira 70s linear infinite}
+.hl-cap:nth-of-type(even).on .hl-geo svg{animation-direction:reverse}
+@keyframes hl-gira{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.hl-cap.on .hl-geo svg{animation:none}}
+.hl-arte::before,.hl-arte::after{content:"";position:absolute;left:0;right:0;height:34%;z-index:-1;pointer-events:none}
+.hl-arte::before{top:0;background:linear-gradient(#031518,transparent)}
+.hl-arte::after{bottom:0;background:linear-gradient(transparent,#031518)}
+
+/* Portada: átomo que respira en lugar del mosaico */
+.sb-hero .sb-patron{display:none!important}
+.sb-hero::after{display:none}
+.at-hero{display:block;width:min(100%,64vh,460px);aspect-ratio:1;margin:calc(var(--nav-height,70px) + 2vh) auto 0;opacity:0;transition:opacity 2.4s ease;-webkit-mask:radial-gradient(circle,#000 62%,transparent 71%);mask:radial-gradient(circle,#000 62%,transparent 71%)}
+.at-hero.on{opacity:1}
+.sb-hero .hero-content{padding-top:0!important}
+@media(min-width:900px){.at-hero{width:min(46vw,66vh,560px)}}
+.sb-hero{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:center}
+.sb-hero .hero-content{width:100%;max-width:44rem}
+
+/* Problemas: cada tarjeta gira del problema a su solución */
+.problemas-bloques{perspective:1500px}
+.problema-bloque.fx .problema-cols{display:grid!important;grid-template-columns:minmax(0,1fr)!important;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.problema-bloque.fx.vuelta .problema-cols{transform:rotateY(180deg)}
+.problema-bloque.fx .problema-col{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.problema-bloque.fx .problema-col-solucion{transform:rotateY(180deg)}
+.problema-badge-red{color:#F6E3A8!important;background:transparent!important;border:1px solid #d4af6a88!important}
+.fx-btn{margin-top:auto;align-self:flex-start;background:none;border:1px solid #d4af6a99;color:#F6E3A8;border-radius:99px;padding:9px 20px;font:inherit;font-size:1rem;cursor:pointer;transition:background .5s,color .5s}
+.fx-btn:hover,.fx-btn:focus-visible{background:#F6E3A8;color:#031518;outline:none}
+.problema-col>:not(.fx-btn):last-of-type{margin-bottom:18px}
+@media(prefers-reduced-motion:reduce){.problema-bloque.fx .problema-cols{transition:none}}
+
+/* Artes escénicas: ventanas de video sin sonido */
+.hl-cine{display:flex;align-items:center;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;max-width:none!important;padding:8px 24px 22px;margin-top:26px;scrollbar-width:none}
+.hl-cine::-webkit-scrollbar{display:none}
+.hl-cine figure{flex:0 0 min(78vw,320px);margin:0;scroll-snap-align:center;border-radius:22px;overflow:hidden;border:1px solid #d4af6a77;box-shadow:0 20px 50px #0008,0 0 40px #69dace1f;aspect-ratio:1;background:#031518}
+.hl-cine video{width:100%;height:100%;object-fit:cover;display:block}
+@media(min-width:900px){.hl-cine{justify-content:center}.hl-cine figure{flex-basis:260px}}
+
+/* arquitecturas ancestrales */
+.hl-arq{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hl-ar{position:absolute;width:min(78vw,430px)}
+.hl-ar.l{left:max(-6vw,-30px)}.hl-ar.r{right:max(-6vw,-30px)}
+.hl-ar svg{width:100%;display:block;overflow:visible}
+.hl-arq .na{stroke-opacity:.5}.hl-arq .na.t{stroke-opacity:.42}
+.hl-ar.lit svg{filter:drop-shadow(0 0 3px #f6e3a866)}
+@media(min-width:900px){.hl-ar{width:min(34vw,460px)}.hl-ar.l{left:2vw}.hl-ar.r{right:2vw}}

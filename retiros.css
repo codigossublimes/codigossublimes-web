@@ -8,7 +8,7 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: #0A1628;
+  background: #0a2428;
   padding: calc(var(--nav-height, 80px) + 2rem) 1.5rem 3rem;
   overflow: hidden;
 }
@@ -60,7 +60,7 @@
 
 /* =================== SECCIÓN 1: QUÉ ES =================== */
 .que-es {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -99,7 +99,7 @@
 
 /* =================== SECCIÓN 2: PRESENCIA =================== */
 .presencia {
-  background: #0A1628;
+  background: #0a2428;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -137,7 +137,7 @@
 }
 
 .presencia-card {
-  background: #050D1A;
+  background: #05171a;
   border-left: 3px solid var(--color-gold);
   padding: 32px;
   border-radius: 8px;
@@ -177,7 +177,7 @@
 
 /* =================== SECCIÓN 3: INVERSIÓN =================== */
 .inversion-retiro {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -198,7 +198,7 @@
 }
 
 .inversion-box {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid var(--color-gold);
   border-radius: 12px;
   padding: 60px;
@@ -237,7 +237,7 @@
 
 /* =================== SECCIÓN 4: CÓMO NACE =================== */
 .como-nace {
-  background: #0A1628;
+  background: #0a2428;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;
@@ -287,7 +287,7 @@
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: #0A1628;
+  background: #0a2428;
   border: 2px solid var(--color-gold);
   display: flex;
   align-items: center;

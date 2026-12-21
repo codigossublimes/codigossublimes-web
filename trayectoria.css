@@ -4,7 +4,7 @@
    PARTE A — NÚMEROS IMPACTO
    ============================================================ */
 .trajectory-numbers {
-  background: linear-gradient(180deg, rgba(13,31,60,0.86) 0%, rgba(10,22,40,0.86) 100%);
+  background: linear-gradient(180deg, rgba(13,54,60,0.86) 0%, rgba(10,36,40,0.86) 100%);
   padding: 120px 1.5rem;
   position: relative;
   z-index: 2;
@@ -67,20 +67,20 @@ body[data-theme="light"] .number-label {
 
 .numbers-note {
   font-size: 0.78rem;
-  color: #7A8B9A;
+  color: #7a9a97;
   font-weight: 300;
   margin-top: 1rem;
 }
 
 body[data-theme="light"] .numbers-note {
-  color: #8a9aaa;
+  color: #8aaaa7;
 }
 
 /* ============================================================
    PARTE B — TIMELINE
    ============================================================ */
 .trajectory-timeline {
-  background: linear-gradient(180deg, rgba(10,22,40,0.86) 0%, rgba(13,31,60,0.86) 100%);
+  background: linear-gradient(180deg, rgba(10,36,40,0.86) 0%, rgba(13,54,60,0.86) 100%);
   padding: 120px 1.5rem;
   position: relative;
   z-index: 2;
@@ -107,13 +107,13 @@ body[data-theme="light"] .trajectory-timeline {
 .timeline-subtitle {
   font-size: 1rem;
   font-weight: 300;
-  color: #B0C4D8;
+  color: #b0d8d4;
   text-align: center;
   margin-bottom: 4rem;
 }
 
 body[data-theme="light"] .timeline-subtitle {
-  color: #4A7A9A;
+  color: #4a9a92;
 }
 
 .timeline {
@@ -154,7 +154,7 @@ body[data-theme="light"] .timeline-subtitle {
   height: 14px;
   border-radius: 50%;
   background: var(--color-gold);
-  border: 3px solid #0A1628;
+  border: 3px solid #0a2428;
   box-shadow: 0 0 12px rgba(212, 175, 55, 0.5);
   z-index: 1;
 }
@@ -191,7 +191,7 @@ body[data-theme="light"] .timeline-text {
    PARTE C — REFERENTES TEÓRICOS
    ============================================================ */
 .trajectory-references {
-  background: rgba(11,26,46,0.86);
+  background: rgba(11,41,46,0.86);
   border-top: 2px solid var(--color-gold);
   padding: 100px 1.5rem;
   position: relative;
@@ -233,7 +233,7 @@ body[data-theme="light"] .references-subtitle {
 .references-intro {
   font-size: 1rem;
   line-height: 1.8;
-  color: #C0D0DD;
+  color: #ddd5c0;
   font-weight: 300;
   max-width: 800px;
   margin: 0 auto 3rem;
@@ -251,7 +251,7 @@ body[data-theme="light"] .references-intro {
 }
 
 .ref-card {
-  background: #0A1628;
+  background: #0a2428;
   border-left: 3px solid var(--color-gold);
   border-radius: 8px;
   padding: 24px;
@@ -297,31 +297,31 @@ body[data-theme="light"] .ref-field {
 .ref-contribution {
   font-size: 0.82rem;
   line-height: 1.6;
-  color: #9AB0C0;
+  color: #9ac0bc;
   font-weight: 300;
 }
 
 body[data-theme="light"] .ref-contribution {
-  color: #5a6a7a;
+  color: #5a7a77;
 }
 
 .references-note {
   font-size: 0.78rem;
-  color: #7A8B9A;
+  color: #7a9a97;
   font-weight: 300;
   text-align: center;
   margin-top: 2.5rem;
 }
 
 body[data-theme="light"] .references-note {
-  color: #8a9aaa;
+  color: #8aaaa7;
 }
 
 /* ============================================================
    PARTE D — EQUIPO
    ============================================================ */
 .trajectory-team {
-  background: linear-gradient(180deg, rgba(11,26,46,0.86) 0%, rgba(10,22,40,0.86) 100%);
+  background: linear-gradient(180deg, rgba(11,41,46,0.86) 0%, rgba(10,36,40,0.86) 100%);
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -349,7 +349,7 @@ body[data-theme="light"] .trajectory-team {
   font-family: var(--font-heading);
   font-style: italic;
   font-size: 1.05rem;
-  color: #C0D0DD;
+  color: #ddd5c0;
   text-align: center;
   margin-bottom: 3rem;
   font-weight: 400;
@@ -366,7 +366,7 @@ body[data-theme="light"] .team-subtitle {
 }
 
 .team-card {
-  background: #050D1A;
+  background: #05171a;
   border-top: 3px solid var(--color-gold);
   border-radius: 12px;
   padding: 40px;
@@ -386,7 +386,7 @@ body[data-theme="light"] .team-card {
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  background: #050D1A;
+  background: #05171a;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -443,7 +443,7 @@ body[data-theme="light"] .team-formation {
 .team-bio {
   font-size: 0.9rem;
   line-height: 1.7;
-  color: #C8D8E8;
+  color: #e8dfc8;
   font-weight: 300;
   border-top: 1px solid rgba(212, 175, 55, 0.15);
   padding-top: 1.2rem;
@@ -457,7 +457,7 @@ body[data-theme="light"] .team-bio {
    PARTE E — RECONOCIMIENTOS E INSTITUCIONES
    ============================================================ */
 .trajectory-recognitions {
-  background: linear-gradient(180deg, rgba(10,22,40,0.86) 0%, rgba(13,31,60,0.86) 100%);
+  background: linear-gradient(180deg, rgba(10,36,40,0.86) 0%, rgba(13,54,60,0.86) 100%);
   padding: 100px 1.5rem 120px;
   position: relative;
   z-index: 2;
@@ -504,7 +504,7 @@ body[data-theme="light"] .trajectory-recognitions {
 }
 
 .rec-pill {
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid rgba(212, 175, 55, 0.3);
   border-radius: 8px;
   padding: 10px 18px;
@@ -526,14 +526,14 @@ body[data-theme="light"] .rec-pill {
 
 .recognitions-note {
   font-size: 0.78rem;
-  color: #7A8B9A;
+  color: #7a9a97;
   font-weight: 300;
   text-align: center;
   margin-top: 2.5rem;
 }
 
 body[data-theme="light"] .recognitions-note {
-  color: #8a9aaa;
+  color: #8aaaa7;
 }
 
 /* ============================================================

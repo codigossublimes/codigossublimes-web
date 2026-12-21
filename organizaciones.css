@@ -8,7 +8,7 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: #0A1628;
+  background: #0a2428;
   padding: calc(var(--nav-height, 80px) + 2rem) 1.5rem 3rem;
   overflow: hidden;
 }
@@ -60,7 +60,7 @@
 
 /* =================== SECCIÓN 1: PROBLEMA =================== */
 .problema {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -100,7 +100,7 @@
 }
 
 .problema-pill {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid rgba(212, 175, 55, 0.4);
   border-radius: 12px;
   padding: 32px 28px;
@@ -136,7 +136,7 @@
 
 /* =================== SECCIÓN 2: TRANSFORMA =================== */
 .transforma {
-  background: #0A1628;
+  background: #0a2428;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -175,7 +175,7 @@
 }
 
 .transforma-card {
-  background: #050D1A;
+  background: #05171a;
   border-left: 3px solid var(--color-gold);
   padding: 32px;
   border-radius: 8px;
@@ -210,7 +210,7 @@
 
 /* =================== SECCIÓN 3: ACORDEÓN =================== */
 .problemas-acordeon {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -250,7 +250,7 @@
 
 .acordeon-pregunta {
   width: 100%;
-  background: #0A1628;
+  background: #0a2428;
   border: none;
   color: var(--color-white);
   font-family: var(--font-body);
@@ -267,7 +267,7 @@
 }
 
 .acordeon-pregunta:hover {
-  background: #0D1F33;
+  background: #0d2e33;
 }
 
 .acordeon-flecha {
@@ -288,7 +288,7 @@
 .acordeon-respuesta {
   max-height: 0;
   overflow: hidden;
-  background: #050D1A;
+  background: #05171a;
   transition: max-height 0.4s ease;
 }
 
@@ -302,7 +302,7 @@
 
 /* =================== SECCIÓN 4: ALIANZA =================== */
 .alianza {
-  background: #0A1628;
+  background: #0a2428;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -340,7 +340,7 @@
 }
 
 .alianza-card {
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid rgba(212, 175, 55, 0.4);
   padding: 48px;
   border-radius: 12px;
@@ -381,7 +381,7 @@
 
 /* =================== SECCIÓN 5: CLUB =================== */
 .club {
-  background: #050D1A;
+  background: #05171a;
   padding: 100px 1.5rem;
   position: relative;
   z-index: 2;
@@ -419,7 +419,7 @@
 }
 
 .club-card {
-  background: #0A1628;
+  background: #0a2428;
   border: 1px solid rgba(212, 175, 55, 0.4);
   padding: 32px 20px;
   border-radius: 12px;
@@ -439,7 +439,7 @@
 
 .club-nucleo {
   border: 3px solid var(--color-gold);
-  background: linear-gradient(180deg, #0A1628 0%, #050D1A 100%);
+  background: linear-gradient(180deg, #0a2428 0%, #05171a 100%);
 }
 
 .club-badge {
@@ -472,7 +472,7 @@
 
 /* =================== SECCIÓN 6: ROI =================== */
 .roi {
-  background: #0A1628;
+  background: #0a2428;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;
@@ -534,7 +534,7 @@
 }
 
 .roi-caja {
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid var(--color-gold);
   border-radius: 12px;
   padding: 40px;
@@ -551,7 +551,7 @@
 
 /* =================== SECCIÓN 7: PASOS =================== */
 .pasos {
-  background: #050D1A;
+  background: #05171a;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;
@@ -601,7 +601,7 @@
   top: 0;
   width: 48px;
   height: 48px;
-  background: #0A1628;
+  background: #0a2428;
   border: 2px solid var(--color-gold);
   border-radius: 50%;
   display: flex;
@@ -642,7 +642,7 @@
 
 /* =================== SECCIÓN 8: CIERRE =================== */
 .cierre {
-  background: #0A1628;
+  background: #0a2428;
   padding: 80px 1.5rem;
   position: relative;
   z-index: 2;
@@ -654,7 +654,7 @@
 }
 
 .cierre-caja {
-  background: #050D1A;
+  background: #05171a;
   border: 1px solid var(--color-gold);
   border-radius: 12px;
   padding: 60px 40px;
@@ -694,7 +694,7 @@
 
   /* Niveles de participación: escalera vertical (sin carrusel horizontal) */
   .club {
-    --club-bg: #050D1A;
+    --club-bg: #05171a;
   }
 
   body[data-theme="light"] .club {
