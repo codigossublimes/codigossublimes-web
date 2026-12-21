@@ -46,7 +46,7 @@ if(!q&&'IntersectionObserver' in window){
   io.observe(h)});
  document.querySelectorAll('main p, main blockquote').forEach(p=>{if(p.closest('.sb-qg,form,[aria-live]'))return;p.classList.add('sb-p');io.observe(p)});
 }
-const b=document.createElement('div');b.className='sb-prev';b.textContent='Vista previa, no publicada';B.append(b);
+
 })();
 /* Sólidos platónicos, pirámide, espirales y polígonos flotando */
 (()=>{
