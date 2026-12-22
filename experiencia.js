@@ -119,13 +119,13 @@ if(hero&&!document.getElementById('hilo')){
   const hr=hero.getBoundingClientRect();hh=hr.height;const so=RM?0:clamp(-hr.top/(hh*.85));const op=RM?1:clamp((ms-start)/3200);
   const c=fS*fdpr/2,T=RM?0:ms/1000;fg.setTransform(1,0,0,1,0,0);fg.clearRect(0,0,fcv.width,fcv.height);fg.translate(c,c);fg.scale(c/100*.95,c/100*.95);fg.globalCompositeOperation='lighter';
   const ap=FL.ap,ex=FL.ex;
-  layers.forEach((Ly,li)=>{const n=Ly.n;let grow=1,rotx=0,al=1,ty=0,scale=1;
+  layers.forEach((Ly,li)=>{const n=Ly.n;let grow=1,rotx=0,al=1,ty=0,scale=1;const lu=Math.min(1,9/n);
    // aparición
    const o=ease(clamp(op*1.25-li*.1));
    if(ap==0)grow=o;else if(ap==1){grow=Math.min(1,o*1.3);rotx=(1-o)*3.2}else if(ap==2){grow=1}else{grow=ease(clamp(op*2-li*.35))}
    // salida
    if(ex==0){grow*=1-so*.75;al=1-so}else if(ex==1){scale=1+so*.7;al=1-so}else if(ex==2){rotx+=so*1.6*(li%2?-1:1);scale=1-so*.5;al=1-so*.9}else{ty=so*60;al=1-so}
-   if(al<=.01)return;
+   if(al<=.01)return;al*=lu;
    for(let i=0;i<n;i++){let gi=grow;if(ap==2){gi=ease(clamp(op*3.2-i/n*2.2-li*.1))}if(gi<=.01)continue;
     const L=Ly.len*(1+.05*Math.sin(T*.7+li))*gi*scale,W=L*Ly.w;fg.save();fg.translate(0,ty);fg.rotate(i/n*TAU+Ly.ph+T*Ly.sp+rotx);
     const gr=fg.createLinearGradient(0,0,0,-L);gr.addColorStop(0,'rgba(212,175,106,0)');gr.addColorStop(.55,li%2?`rgba(${TURQ},${.13*al})`:`rgba(${GOLD},${.12*al})`);gr.addColorStop(1,`rgba(${TURQ},${.02*al})`);
